@@ -1,0 +1,341 @@
+{
+  "productAliases": {
+    "prd_001": [
+      "rice",
+      "miniket",
+      "চাল",
+      "মিনিকেট"
+    ],
+    "prd_002": [
+      "lentil",
+      "lentils",
+      "dal",
+      "daal",
+      "ডাল",
+      "মসুর"
+    ],
+    "prd_003": [
+      "oil",
+      "soybean",
+      "তেল",
+      "সয়াবিন"
+    ],
+    "prd_004": [
+      "atta",
+      "flour",
+      "আটা",
+      "ময়দা"
+    ],
+    "prd_005": [
+      "salt",
+      "লবণ",
+      "নুন"
+    ],
+    "prd_006": [
+      "sugar",
+      "চিনি"
+    ],
+    "prd_007": [
+      "turmeric",
+      "holud",
+      "হলুদ"
+    ],
+    "prd_008": [
+      "chinigura",
+      "aromatic",
+      "polao",
+      "পোলাও",
+      "চিনিগুঁড়া"
+    ],
+    "prd_009": [
+      "milk",
+      "দুধ"
+    ],
+    "prd_010": [
+      "egg",
+      "eggs",
+      "ডিম"
+    ],
+    "prd_011": [
+      "yogurt",
+      "doi",
+      "দই"
+    ],
+    "prd_012": [
+      "butter",
+      "মাখন"
+    ],
+    "prd_013": [
+      "chips",
+      "চিপস"
+    ],
+    "prd_014": [
+      "biscuit",
+      "biscuits",
+      "বিস্কুট"
+    ],
+    "prd_015": [
+      "juice",
+      "mango",
+      "জুস",
+      "আম"
+    ],
+    "prd_016": [
+      "water",
+      "পানি"
+    ],
+    "prd_017": [
+      "noodles",
+      "noodle",
+      "নুডলস"
+    ],
+    "prd_018": [
+      "tea",
+      "cha",
+      "চা"
+    ],
+    "prd_019": [
+      "peanut",
+      "peanuts",
+      "badam",
+      "বাদাম"
+    ],
+    "prd_020": [
+      "dishwash",
+      "dish",
+      "থালা"
+    ],
+    "prd_021": [
+      "laundry",
+      "detergent",
+      "powder",
+      "পাউডার",
+      "ডিটারজেন্ট"
+    ],
+    "prd_022": [
+      "floor",
+      "cleaner",
+      "মেঝে"
+    ],
+    "prd_023": [
+      "tissue",
+      "টিস্যু"
+    ],
+    "prd_024": [
+      "coil",
+      "mosquito",
+      "কয়েল",
+      "মশা"
+    ],
+    "prd_025": [
+      "soap",
+      "সাবান"
+    ],
+    "prd_026": [
+      "toothpaste",
+      "paste",
+      "টুথপেস্ট"
+    ],
+    "prd_027": [
+      "shampoo",
+      "শ্যাম্পু"
+    ],
+    "prd_028": [
+      "coconut",
+      "hair oil",
+      "নারকেল"
+    ],
+    "prd_029": [
+      "handwash",
+      "hand wash",
+      "হ্যান্ডওয়াশ"
+    ],
+    "prd_030": [
+      "face wash",
+      "facewash",
+      "ফেসওয়াশ"
+    ]
+  },
+  "numberWords": {
+    "one": 1,
+    "two": 2,
+    "three": 3,
+    "four": 4,
+    "five": 5,
+    "six": 6,
+    "seven": 7,
+    "eight": 8,
+    "nine": 9,
+    "ten": 10,
+    "a": 1,
+    "an": 1,
+    "dozen": 12,
+    "এক": 1,
+    "একটা": 1,
+    "একটি": 1,
+    "দুই": 2,
+    "দুটো": 2,
+    "দুটি": 2,
+    "তিন": 3,
+    "তিনটা": 3,
+    "চার": 4,
+    "চারটা": 4,
+    "পাঁচ": 5,
+    "পাঁচটা": 5,
+    "ছয়": 6,
+    "সাত": 7,
+    "আট": 8,
+    "নয়": 9,
+    "দশ": 10
+  },
+  "paymentWords": {
+    "cod": [
+      "cash on delivery",
+      "cod",
+      "ক্যাশ অন ডেলিভারি"
+    ],
+    "mobile": [
+      "bkash",
+      "nagad",
+      "rocket",
+      "mobile",
+      "বিকাশ",
+      "নগদ"
+    ],
+    "card": [
+      "card",
+      "visa",
+      "master",
+      "কার্ড"
+    ],
+    "cash": [
+      "cash",
+      "নগদ টাকা",
+      "ক্যাশ"
+    ]
+  },
+  "deliveryWords": {
+    "delivery": [
+      "deliver",
+      "delivery",
+      "home",
+      "ডেলিভারি",
+      "বাসায়"
+    ],
+    "pickup": [
+      "pickup",
+      "pick up",
+      "take away",
+      "নিয়ে যাবে"
+    ]
+  },
+  "invoiceWords": [
+    "invoice",
+    "bill",
+    "receipt",
+    "ইনভয়েস",
+    "বিল",
+    "রসিদ"
+  ],
+  "createWords": [
+    "add",
+    "create",
+    "new product",
+    "নতুন",
+    "যোগ"
+  ],
+  "priceWords": [
+    "price",
+    "taka",
+    "tk",
+    "দাম",
+    "টাকা"
+  ],
+  "costWords": [
+    "cost",
+    "buying",
+    "purchase",
+    "কেনা"
+  ],
+  "stockWords": [
+    "stock",
+    "quantity",
+    "pieces",
+    "pcs",
+    "স্টক",
+    "পিস"
+  ],
+  "assistantIntents": [
+    {
+      "intent": "sales_today",
+      "period": "today",
+      "keywords": [
+        "today",
+        "sales today",
+        "আজ",
+        "আজকের"
+      ]
+    },
+    {
+      "intent": "sales_week",
+      "period": "this-week",
+      "keywords": [
+        "week",
+        "সপ্তাহ"
+      ]
+    },
+    {
+      "intent": "sales_month",
+      "period": "this-month",
+      "keywords": [
+        "month",
+        "মাস"
+      ]
+    },
+    {
+      "intent": "low_stock",
+      "period": "now",
+      "keywords": [
+        "low stock",
+        "stock",
+        "restock",
+        "out of stock",
+        "স্টক",
+        "শেষ"
+      ]
+    },
+    {
+      "intent": "top_products",
+      "period": "this-month",
+      "keywords": [
+        "best",
+        "top",
+        "selling",
+        "popular",
+        "সবচেয়ে",
+        "বেশি বিক্রি"
+      ]
+    },
+    {
+      "intent": "pending_orders",
+      "period": "now",
+      "keywords": [
+        "pending",
+        "orders",
+        "deliver",
+        "অর্ডার",
+        "পেন্ডিং"
+      ]
+    },
+    {
+      "intent": "expenses",
+      "period": "this-month",
+      "keywords": [
+        "expense",
+        "cost",
+        "spend",
+        "খরচ"
+      ]
+    }
+  ]
+}

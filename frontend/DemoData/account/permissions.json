@@ -1,0 +1,189 @@
+[
+  {
+    "id": "perm_1_pos",
+    "userId": "usr_staff_1",
+    "module": "pos",
+    "canView": true,
+    "canCreate": true,
+    "canEdit": true,
+    "canDelete": false,
+    "createdAt": "2026-02-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_1_inventory",
+    "userId": "usr_staff_1",
+    "module": "inventory",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-02-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_1_customers",
+    "userId": "usr_staff_1",
+    "module": "customers",
+    "canView": true,
+    "canCreate": true,
+    "canEdit": true,
+    "canDelete": false,
+    "createdAt": "2026-02-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_1_orders",
+    "userId": "usr_staff_1",
+    "module": "orders",
+    "canView": true,
+    "canCreate": true,
+    "canEdit": true,
+    "canDelete": false,
+    "createdAt": "2026-02-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_1_invoices",
+    "userId": "usr_staff_1",
+    "module": "invoices",
+    "canView": true,
+    "canCreate": true,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-02-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_1_dashboard",
+    "userId": "usr_staff_1",
+    "module": "dashboard",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-02-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_1_hrm",
+    "userId": "usr_staff_1",
+    "module": "hrm",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-02-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_2_inventory",
+    "userId": "usr_staff_2",
+    "module": "inventory",
+    "canView": true,
+    "canCreate": true,
+    "canEdit": true,
+    "canDelete": true,
+    "createdAt": "2026-03-19T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_2_orders",
+    "userId": "usr_staff_2",
+    "module": "orders",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-03-19T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_2_reports",
+    "userId": "usr_staff_2",
+    "module": "reports",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-03-19T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_2_suppliers",
+    "userId": "usr_staff_2",
+    "module": "suppliers",
+    "canView": true,
+    "canCreate": true,
+    "canEdit": true,
+    "canDelete": false,
+    "createdAt": "2026-03-19T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_2_dashboard",
+    "userId": "usr_staff_2",
+    "module": "dashboard",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-03-19T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_2_hrm",
+    "userId": "usr_staff_2",
+    "module": "hrm",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-03-19T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_3_customers",
+    "userId": "usr_staff_3",
+    "module": "customers",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-07-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_3_orders",
+    "userId": "usr_staff_3",
+    "module": "orders",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": true,
+    "canDelete": false,
+    "createdAt": "2026-07-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_3_delivery",
+    "userId": "usr_staff_3",
+    "module": "delivery",
+    "canView": true,
+    "canCreate": true,
+    "canEdit": true,
+    "canDelete": false,
+    "createdAt": "2026-07-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  },
+  {
+    "id": "perm_3_hrm",
+    "userId": "usr_staff_3",
+    "module": "hrm",
+    "canView": true,
+    "canCreate": false,
+    "canEdit": false,
+    "canDelete": false,
+    "createdAt": "2026-07-07T06:00:00.000Z",
+    "updatedAt": "2026-11-04T06:00:00.000Z"
+  }
+]

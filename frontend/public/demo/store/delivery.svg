@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-label="Delivery rider">
+  <rect width="960" height="720" fill="#fffbeb"/>
+  <path d="M0 560h960v160H0z" fill="#e5e7eb"/><path d="M0 600h960" stroke="#fff" stroke-width="10" stroke-dasharray="60 40"/>
+  <circle cx="300" cy="540" r="70" fill="#1f2937"/><circle cx="300" cy="540" r="30" fill="#9ca3af"/>
+  <circle cx="680" cy="540" r="70" fill="#1f2937"/><circle cx="680" cy="540" r="30" fill="#9ca3af"/>
+  <path d="M300 540l120-150h200l60 150" fill="none" stroke="#0f766e" stroke-width="26" stroke-linejoin="round"/>
+  <rect x="200" y="300" width="200" height="160" rx="16" fill="#f59e0b"/><text x="300" y="395" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="30" fill="#78350f">SHAPLA</text>
+  <circle cx="520" cy="250" r="44" fill="#92400e"/><path d="M480 300h90l30 100h-130z" fill="#0f766e"/>
+</svg>

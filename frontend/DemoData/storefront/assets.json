@@ -1,0 +1,57 @@
+[
+  {
+    "id": "asset_logo",
+    "url": "/demo/store/logo.svg",
+    "mimeType": "image/svg+xml",
+    "size": 4000,
+    "width": 320,
+    "height": 320,
+    "sortOrder": 0,
+    "altTextEn": "Shapla Mart logo",
+    "altTextBn": "শাপলা মার্ট লোগো"
+  },
+  {
+    "id": "asset_hero",
+    "url": "/demo/store/hero.svg",
+    "mimeType": "image/svg+xml",
+    "size": 4900,
+    "width": 1200,
+    "height": 640,
+    "sortOrder": 1,
+    "altTextEn": "A basket of groceries",
+    "altTextBn": "মুদি পণ্যের ঝুড়ি"
+  },
+  {
+    "id": "asset_about",
+    "url": "/demo/store/about.svg",
+    "mimeType": "image/svg+xml",
+    "size": 5800,
+    "width": 960,
+    "height": 720,
+    "sortOrder": 2,
+    "altTextEn": "Shapla Mart shopfront",
+    "altTextBn": "শাপলা মার্টের দোকান"
+  },
+  {
+    "id": "asset_delivery",
+    "url": "/demo/store/delivery.svg",
+    "mimeType": "image/svg+xml",
+    "size": 6700,
+    "width": 960,
+    "height": 720,
+    "sortOrder": 3,
+    "altTextEn": "Delivery rider",
+    "altTextBn": "ডেলিভারি রাইডার"
+  },
+  {
+    "id": "asset_promo",
+    "url": "/demo/store/promo.svg",
+    "mimeType": "image/svg+xml",
+    "size": 7600,
+    "width": 1200,
+    "height": 480,
+    "sortOrder": 4,
+    "altTextEn": "Weekend combo banner",
+    "altTextBn": "উইকেন্ড কম্বো ব্যানার"
+  }
+]

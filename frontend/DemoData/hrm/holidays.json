@@ -1,0 +1,20 @@
+[
+  {
+    "id": "hol_1",
+    "holidayDate": "2026-11-08",
+    "name": "Annual stock-taking day",
+    "isPaid": true
+  },
+  {
+    "id": "hol_2",
+    "holidayDate": "2026-10-12",
+    "name": "Staff picnic",
+    "isPaid": true
+  },
+  {
+    "id": "hol_3",
+    "holidayDate": "2026-12-16",
+    "name": "Store anniversary (closed)",
+    "isPaid": true
+  }
+]

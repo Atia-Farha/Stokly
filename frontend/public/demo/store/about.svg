@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-label="Shapla Mart shopfront">
+  <rect width="960" height="720" fill="#f0fdfa"/>
+  <rect x="120" y="180" width="720" height="440" rx="20" fill="#fff" stroke="#0f766e" stroke-width="8"/>
+  <path d="M100 180h760l-40-90H140z" fill="#0f766e"/>
+  <path d="M140 180h120v40a60 60 0 0 1-120 0z" fill="#fef3c7"/><path d="M260 180h120v40a60 60 0 0 1-120 0z" fill="#f59e0b"/><path d="M380 180h120v40a60 60 0 0 1-120 0z" fill="#fef3c7"/><path d="M500 180h120v40a60 60 0 0 1-120 0z" fill="#f59e0b"/><path d="M620 180h120v40a60 60 0 0 1-120 0z" fill="#fef3c7"/><path d="M740 180h120v40a60 60 0 0 1-120 0z" fill="#f59e0b"/>
+  <text x="480" y="150" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="52" fill="#fff">SHAPLA MART</text>
+  <rect x="180" y="300" width="260" height="260" rx="12" fill="#ccfbf1"/><rect x="520" y="300" width="260" height="320" rx="12" fill="#134e4a"/>
+  <rect x="200" y="320" width="44" height="56" rx="6" fill="#b7791f"/><rect x="258" y="320" width="44" height="56" rx="6" fill="#2b6cb0"/><rect x="316" y="320" width="44" height="56" rx="6" fill="#c05621"/><rect x="374" y="320" width="44" height="56" rx="6" fill="#2f855a"/><rect x="200" y="400" width="44" height="56" rx="6" fill="#2b6cb0"/><rect x="258" y="400" width="44" height="56" rx="6" fill="#c05621"/><rect x="316" y="400" width="44" height="56" rx="6" fill="#2f855a"/><rect x="374" y="400" width="44" height="56" rx="6" fill="#6b46c1"/><rect x="200" y="480" width="44" height="56" rx="6" fill="#c05621"/><rect x="258" y="480" width="44" height="56" rx="6" fill="#2f855a"/><rect x="316" y="480" width="44" height="56" rx="6" fill="#6b46c1"/><rect x="374" y="480" width="44" height="56" rx="6" fill="#b7791f"/>
+  <circle cx="740" cy="470" r="10" fill="#fef3c7"/>
+</svg>

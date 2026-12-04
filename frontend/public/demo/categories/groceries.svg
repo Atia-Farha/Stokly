@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Groceries">
+  <rect width="400" height="240" rx="28" fill="#f5ead7"/>
+  <circle cx="320" cy="60" r="70" fill="#b7791f" opacity=".18"/><circle cx="70" cy="200" r="50" fill="#b7791f" opacity=".12"/>
+  <text x="32" y="140" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="30" fill="#995b01">Groceries</text>
+</svg>

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "des_1",
+    "name": "Cashier",
+    "departmentId": "dep_1",
+    "isActive": true
+  },
+  {
+    "id": "des_2",
+    "name": "Sales Associate",
+    "departmentId": "dep_1",
+    "isActive": true
+  },
+  {
+    "id": "des_3",
+    "name": "Store Keeper",
+    "departmentId": "dep_2",
+    "isActive": true
+  },
+  {
+    "id": "des_4",
+    "name": "Delivery Rider",
+    "departmentId": "dep_3",
+    "isActive": true
+  },
+  {
+    "id": "des_5",
+    "name": "Store Manager",
+    "departmentId": "dep_4",
+    "isActive": true
+  }
+]

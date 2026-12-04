@@ -1,0 +1,701 @@
+[
+  {
+    "id": "page_home",
+    "siteId": "site_demo",
+    "title": "Home",
+    "slug": "home",
+    "pageType": "home",
+    "status": "published",
+    "isHomePage": true,
+    "includeInNavigation": false,
+    "navigationLabel": {
+      "en": "Home",
+      "bn": "হোম"
+    },
+    "navigationOrder": 0,
+    "enabledLocales": [
+      "en",
+      "bn"
+    ],
+    "seoSettings": {
+      "title": {
+        "en": "Shapla Mart — Fresh groceries delivered in Dhanmondi",
+        "bn": "শাপলা মার্ট — ধানমন্ডিতে তাজা বাজার ডেলিভারি"
+      },
+      "description": {
+        "en": "Order rice, dal, oil, dairy and home essentials online. Same-day delivery, cash on delivery.",
+        "bn": "অনলাইনে চাল, ডাল, তেল, দুধ ও ঘরের প্রয়োজনীয় পণ্য অর্ডার করুন। একই দিনে ডেলিভারি, ক্যাশ অন ডেলিভারি।"
+      }
+    },
+    "draftDocument": {
+      "version": 1,
+      "header": {
+        "logoUrl": "/demo/store/logo.svg",
+        "showCatalog": true,
+        "showCart": true
+      },
+      "footer": {
+        "text": {
+          "en": "Shapla Mart · Fresh groceries and daily needs in Dhanmondi since 2019.",
+          "bn": "শাপলা মার্ট · ২০১৯ সাল থেকে ধানমন্ডিতে তাজা মুদি ও দৈনন্দিন পণ্য।"
+        },
+        "showContact": true
+      },
+      "sections": [
+        {
+          "id": "sec_announcement",
+          "type": "announcement",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Free delivery on orders over ৳1,500 in Dhanmondi, Lalmatia and Mohammadpur",
+              "bn": "ধানমন্ডি, লালমাটিয়া ও মোহাম্মদপুরে ৳১,৫০০-এর বেশি অর্ডারে ফ্রি ডেলিভারি"
+            }
+          }
+        },
+        {
+          "id": "sec_hero",
+          "type": "hero",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Fresh groceries, delivered today",
+              "bn": "তাজা বাজার, আজই আপনার দোরগোড়ায়"
+            },
+            "body": {
+              "en": "Rice, dal, oil, dairy and home essentials from the shop you already trust. Order before 4pm for same-day delivery. Pay cash on delivery.",
+              "bn": "যে দোকানকে আপনি বিশ্বাস করেন, সেখান থেকেই চাল, ডাল, তেল, দুধ ও ঘরের প্রয়োজনীয় পণ্য। বিকেল ৪টার আগে অর্ডার করলে একই দিনে ডেলিভারি। ক্যাশ অন ডেলিভারি।"
+            },
+            "ctaLabel": {
+              "en": "Shop now",
+              "bn": "এখনই কিনুন"
+            },
+            "ctaHref": "/catalog",
+            "imageUrl": "/demo/store/hero.svg",
+            "imageAlt": {
+              "en": "A basket of groceries",
+              "bn": "মুদি পণ্যের ঝুড়ি"
+            }
+          }
+        },
+        {
+          "id": "sec_categories",
+          "type": "categoryNavigation",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Shop by category",
+              "bn": "ক্যাটাগরি অনুযায়ী কিনুন"
+            },
+            "categories": [
+              "Groceries",
+              "Fresh & Dairy",
+              "Snacks & Drinks",
+              "Home Care",
+              "Personal Care"
+            ]
+          }
+        },
+        {
+          "id": "sec_products",
+          "type": "productGrid",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "This week's picks",
+              "bn": "এই সপ্তাহের বাছাই"
+            },
+            "productLimit": 8,
+            "productSort": "newest"
+          }
+        },
+        {
+          "id": "sec_promo",
+          "type": "promotionalBanner",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Weekend kitchen combo — save ৳80",
+              "bn": "উইকেন্ড কিচেন কম্বো — ৳৮০ সাশ্রয়"
+            },
+            "body": {
+              "en": "Miniket rice 5kg + soybean oil 2L + red lentils 1kg. Friday and Saturday only.",
+              "bn": "মিনিকেট চাল ৫ কেজি + সয়াবিন তেল ২ লিটার + মসুর ডাল ১ কেজি। শুধু শুক্র ও শনিবার।"
+            },
+            "ctaLabel": {
+              "en": "View products",
+              "bn": "পণ্য দেখুন"
+            },
+            "ctaHref": "/catalog?category=Groceries"
+          }
+        },
+        {
+          "id": "sec_promise",
+          "type": "imageText",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Why neighbours shop with us",
+              "bn": "প্রতিবেশীরা কেন আমাদের থেকে কেনেন"
+            },
+            "body": {
+              "en": "Fair, printed prices. Dairy delivered fresh every morning. If anything arrives damaged, we replace it the same day — no questions asked.",
+              "bn": "ন্যায্য ও ছাপানো দাম। প্রতিদিন সকালে তাজা দুগ্ধজাত পণ্য। কোনো পণ্য নষ্ট অবস্থায় পৌঁছালে একই দিনে বদলে দিই — কোনো প্রশ্ন ছাড়াই।"
+            },
+            "imageUrl": "/demo/store/about.svg",
+            "imageAlt": {
+              "en": "Shapla Mart shopfront",
+              "bn": "শাপলা মার্টের দোকান"
+            },
+            "imagePosition": "right"
+          }
+        },
+        {
+          "id": "sec_hours",
+          "type": "contactHours",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Visit or call us",
+              "bn": "আসুন অথবা ফোন করুন"
+            },
+            "body": {
+              "en": "House 12, Road 5, Dhanmondi, Dhaka · 01710-000111",
+              "bn": "বাড়ি ১২, রোড ৫, ধানমন্ডি, ঢাকা · ০১৭১০-০০০১১১"
+            },
+            "hours": {
+              "en": "Saturday–Thursday 9am–10pm · Friday 3pm–10pm",
+              "bn": "শনি–বৃহস্পতি সকাল ৯টা–রাত ১০টা · শুক্রবার বিকেল ৩টা–রাত ১০টা"
+            }
+          }
+        }
+      ]
+    },
+    "publishedDocument": {
+      "version": 1,
+      "header": {
+        "logoUrl": "/demo/store/logo.svg",
+        "showCatalog": true,
+        "showCart": true
+      },
+      "footer": {
+        "text": {
+          "en": "Shapla Mart · Fresh groceries and daily needs in Dhanmondi since 2019.",
+          "bn": "শাপলা মার্ট · ২০১৯ সাল থেকে ধানমন্ডিতে তাজা মুদি ও দৈনন্দিন পণ্য।"
+        },
+        "showContact": true
+      },
+      "sections": [
+        {
+          "id": "sec_announcement",
+          "type": "announcement",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Free delivery on orders over ৳1,500 in Dhanmondi, Lalmatia and Mohammadpur",
+              "bn": "ধানমন্ডি, লালমাটিয়া ও মোহাম্মদপুরে ৳১,৫০০-এর বেশি অর্ডারে ফ্রি ডেলিভারি"
+            }
+          }
+        },
+        {
+          "id": "sec_hero",
+          "type": "hero",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Fresh groceries, delivered today",
+              "bn": "তাজা বাজার, আজই আপনার দোরগোড়ায়"
+            },
+            "body": {
+              "en": "Rice, dal, oil, dairy and home essentials from the shop you already trust. Order before 4pm for same-day delivery. Pay cash on delivery.",
+              "bn": "যে দোকানকে আপনি বিশ্বাস করেন, সেখান থেকেই চাল, ডাল, তেল, দুধ ও ঘরের প্রয়োজনীয় পণ্য। বিকেল ৪টার আগে অর্ডার করলে একই দিনে ডেলিভারি। ক্যাশ অন ডেলিভারি।"
+            },
+            "ctaLabel": {
+              "en": "Shop now",
+              "bn": "এখনই কিনুন"
+            },
+            "ctaHref": "/catalog",
+            "imageUrl": "/demo/store/hero.svg",
+            "imageAlt": {
+              "en": "A basket of groceries",
+              "bn": "মুদি পণ্যের ঝুড়ি"
+            }
+          }
+        },
+        {
+          "id": "sec_categories",
+          "type": "categoryNavigation",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Shop by category",
+              "bn": "ক্যাটাগরি অনুযায়ী কিনুন"
+            },
+            "categories": [
+              "Groceries",
+              "Fresh & Dairy",
+              "Snacks & Drinks",
+              "Home Care",
+              "Personal Care"
+            ]
+          }
+        },
+        {
+          "id": "sec_products",
+          "type": "productGrid",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "This week's picks",
+              "bn": "এই সপ্তাহের বাছাই"
+            },
+            "productLimit": 8,
+            "productSort": "newest"
+          }
+        },
+        {
+          "id": "sec_promo",
+          "type": "promotionalBanner",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Weekend kitchen combo — save ৳80",
+              "bn": "উইকেন্ড কিচেন কম্বো — ৳৮০ সাশ্রয়"
+            },
+            "body": {
+              "en": "Miniket rice 5kg + soybean oil 2L + red lentils 1kg. Friday and Saturday only.",
+              "bn": "মিনিকেট চাল ৫ কেজি + সয়াবিন তেল ২ লিটার + মসুর ডাল ১ কেজি। শুধু শুক্র ও শনিবার।"
+            },
+            "ctaLabel": {
+              "en": "View products",
+              "bn": "পণ্য দেখুন"
+            },
+            "ctaHref": "/catalog?category=Groceries"
+          }
+        },
+        {
+          "id": "sec_promise",
+          "type": "imageText",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Why neighbours shop with us",
+              "bn": "প্রতিবেশীরা কেন আমাদের থেকে কেনেন"
+            },
+            "body": {
+              "en": "Fair, printed prices. Dairy delivered fresh every morning. If anything arrives damaged, we replace it the same day — no questions asked.",
+              "bn": "ন্যায্য ও ছাপানো দাম। প্রতিদিন সকালে তাজা দুগ্ধজাত পণ্য। কোনো পণ্য নষ্ট অবস্থায় পৌঁছালে একই দিনে বদলে দিই — কোনো প্রশ্ন ছাড়াই।"
+            },
+            "imageUrl": "/demo/store/about.svg",
+            "imageAlt": {
+              "en": "Shapla Mart shopfront",
+              "bn": "শাপলা মার্টের দোকান"
+            },
+            "imagePosition": "right"
+          }
+        },
+        {
+          "id": "sec_hours",
+          "type": "contactHours",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Visit or call us",
+              "bn": "আসুন অথবা ফোন করুন"
+            },
+            "body": {
+              "en": "House 12, Road 5, Dhanmondi, Dhaka · 01710-000111",
+              "bn": "বাড়ি ১২, রোড ৫, ধানমন্ডি, ঢাকা · ০১৭১০-০০০১১১"
+            },
+            "hours": {
+              "en": "Saturday–Thursday 9am–10pm · Friday 3pm–10pm",
+              "bn": "শনি–বৃহস্পতি সকাল ৯টা–রাত ১০টা · শুক্রবার বিকেল ৩টা–রাত ১০টা"
+            }
+          }
+        }
+      ]
+    },
+    "draftVersion": 6,
+    "publishedVersion": 6,
+    "publishedAt": "2026-11-29T12:00:00.000Z",
+    "updatedAt": "2026-12-02T11:00:00.000Z",
+    "lifecycleStatus": "published"
+  },
+  {
+    "id": "page_about",
+    "siteId": "site_demo",
+    "title": "About us",
+    "slug": "about",
+    "pageType": "about",
+    "status": "published",
+    "isHomePage": false,
+    "includeInNavigation": true,
+    "navigationLabel": {
+      "en": "About",
+      "bn": "আমাদের কথা"
+    },
+    "navigationOrder": 1,
+    "enabledLocales": [
+      "en",
+      "bn"
+    ],
+    "seoSettings": {
+      "title": {
+        "en": "About Shapla Mart",
+        "bn": "শাপলা মার্ট সম্পর্কে"
+      },
+      "description": {
+        "en": "Our story, our suppliers and our promise.",
+        "bn": "আমাদের গল্প, সরবরাহকারী ও প্রতিশ্রুতি।"
+      }
+    },
+    "draftDocument": {
+      "version": 1,
+      "header": {
+        "logoUrl": "/demo/store/logo.svg",
+        "showCatalog": true,
+        "showCart": true
+      },
+      "footer": {
+        "text": {
+          "en": "Shapla Mart · Fresh groceries and daily needs in Dhanmondi since 2019.",
+          "bn": "শাপলা মার্ট · ২০১৯ সাল থেকে ধানমন্ডিতে তাজা মুদি ও দৈনন্দিন পণ্য।"
+        },
+        "showContact": true
+      },
+      "sections": [
+        {
+          "id": "sec_about_hero",
+          "type": "hero",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Our story",
+              "bn": "আমাদের গল্প"
+            },
+            "body": {
+              "en": "Shapla Mart started in 2019 as a two-shelf corner shop on Road 5. Today we serve more than 1,200 families across Dhanmondi with the same promise: honest prices and friendly service.",
+              "bn": "২০১৯ সালে রোড ৫-এর এক কোণের ছোট দোকান হিসেবে শাপলা মার্টের যাত্রা শুরু। আজ আমরা ধানমন্ডির ১,২০০-এর বেশি পরিবারকে একই প্রতিশ্রুতিতে সেবা দিই: সৎ দাম ও আন্তরিক সেবা।"
+            },
+            "ctaLabel": {
+              "en": "Browse products",
+              "bn": "পণ্য দেখুন"
+            },
+            "ctaHref": "/catalog"
+          }
+        },
+        {
+          "id": "sec_about_text",
+          "type": "imageText",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Local suppliers, fresh stock",
+              "bn": "স্থানীয় সরবরাহকারী, তাজা পণ্য"
+            },
+            "body": {
+              "en": "We buy rice and lentils directly from millers in Naogaon and Bogura and receive dairy every morning, so what you get is never old stock.",
+              "bn": "আমরা নওগাঁ ও বগুড়ার মিল থেকে সরাসরি চাল ও ডাল কিনি এবং প্রতিদিন সকালে দুধ পাই — তাই আপনি কখনো পুরনো পণ্য পাবেন না।"
+            },
+            "imageUrl": "/demo/store/about.svg",
+            "imageAlt": {
+              "en": "Inside the shop",
+              "bn": "দোকানের ভেতর"
+            },
+            "imagePosition": "left"
+          }
+        }
+      ]
+    },
+    "publishedDocument": {
+      "version": 1,
+      "header": {
+        "logoUrl": "/demo/store/logo.svg",
+        "showCatalog": true,
+        "showCart": true
+      },
+      "footer": {
+        "text": {
+          "en": "Shapla Mart · Fresh groceries and daily needs in Dhanmondi since 2019.",
+          "bn": "শাপলা মার্ট · ২০১৯ সাল থেকে ধানমন্ডিতে তাজা মুদি ও দৈনন্দিন পণ্য।"
+        },
+        "showContact": true
+      },
+      "sections": [
+        {
+          "id": "sec_about_hero",
+          "type": "hero",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Our story",
+              "bn": "আমাদের গল্প"
+            },
+            "body": {
+              "en": "Shapla Mart started in 2019 as a two-shelf corner shop on Road 5. Today we serve more than 1,200 families across Dhanmondi with the same promise: honest prices and friendly service.",
+              "bn": "২০১৯ সালে রোড ৫-এর এক কোণের ছোট দোকান হিসেবে শাপলা মার্টের যাত্রা শুরু। আজ আমরা ধানমন্ডির ১,২০০-এর বেশি পরিবারকে একই প্রতিশ্রুতিতে সেবা দিই: সৎ দাম ও আন্তরিক সেবা।"
+            },
+            "ctaLabel": {
+              "en": "Browse products",
+              "bn": "পণ্য দেখুন"
+            },
+            "ctaHref": "/catalog"
+          }
+        },
+        {
+          "id": "sec_about_text",
+          "type": "imageText",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Local suppliers, fresh stock",
+              "bn": "স্থানীয় সরবরাহকারী, তাজা পণ্য"
+            },
+            "body": {
+              "en": "We buy rice and lentils directly from millers in Naogaon and Bogura and receive dairy every morning, so what you get is never old stock.",
+              "bn": "আমরা নওগাঁ ও বগুড়ার মিল থেকে সরাসরি চাল ও ডাল কিনি এবং প্রতিদিন সকালে দুধ পাই — তাই আপনি কখনো পুরনো পণ্য পাবেন না।"
+            },
+            "imageUrl": "/demo/store/about.svg",
+            "imageAlt": {
+              "en": "Inside the shop",
+              "bn": "দোকানের ভেতর"
+            },
+            "imagePosition": "left"
+          }
+        }
+      ]
+    },
+    "draftVersion": 3,
+    "publishedVersion": 3,
+    "publishedAt": "2026-11-26T12:00:00.000Z",
+    "updatedAt": "2026-12-01T11:00:00.000Z",
+    "lifecycleStatus": "published"
+  },
+  {
+    "id": "page_delivery",
+    "siteId": "site_demo",
+    "title": "Delivery info",
+    "slug": "delivery",
+    "pageType": "delivery",
+    "status": "published",
+    "isHomePage": false,
+    "includeInNavigation": true,
+    "navigationLabel": {
+      "en": "Delivery",
+      "bn": "ডেলিভারি"
+    },
+    "navigationOrder": 2,
+    "enabledLocales": [
+      "en",
+      "bn"
+    ],
+    "seoSettings": {
+      "title": {
+        "en": "Delivery areas and charges",
+        "bn": "ডেলিভারি এলাকা ও চার্জ"
+      },
+      "description": {
+        "en": "Where we deliver, how much it costs and how fast.",
+        "bn": "কোথায় ডেলিভারি দিই, খরচ ও সময়।"
+      }
+    },
+    "draftDocument": {
+      "version": 1,
+      "header": {
+        "logoUrl": "/demo/store/logo.svg",
+        "showCatalog": true,
+        "showCart": true
+      },
+      "footer": {
+        "text": {
+          "en": "Shapla Mart · Fresh groceries and daily needs in Dhanmondi since 2019.",
+          "bn": "শাপলা মার্ট · ২০১৯ সাল থেকে ধানমন্ডিতে তাজা মুদি ও দৈনন্দিন পণ্য।"
+        },
+        "showContact": true
+      },
+      "sections": [
+        {
+          "id": "sec_delivery_text",
+          "type": "imageText",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Delivery and ordering",
+              "bn": "ডেলিভারি ও অর্ডার"
+            },
+            "body": {
+              "en": "We deliver across Dhaka. Inside Dhanmondi, Lalmatia and Mohammadpur: ৳60, free above ৳1,500. Other areas: ৳100 via courier, 1–2 days. Orders placed before 4pm are delivered the same evening. Pay cash on delivery.",
+              "bn": "আমরা সারা ঢাকায় ডেলিভারি দিই। ধানমন্ডি, লালমাটিয়া ও মোহাম্মদপুরে ৳৬০, ৳১,৫০০-এর বেশি হলে ফ্রি। অন্যান্য এলাকায় কুরিয়ারে ৳১০০, ১–২ দিন। বিকেল ৪টার আগে অর্ডার করলে সেদিন সন্ধ্যায় ডেলিভারি। ক্যাশ অন ডেলিভারি।"
+            },
+            "imageUrl": "/demo/store/delivery.svg",
+            "imageAlt": {
+              "en": "Delivery rider",
+              "bn": "ডেলিভারি রাইডার"
+            },
+            "imagePosition": "right"
+          }
+        },
+        {
+          "id": "sec_delivery_hours",
+          "type": "contactHours",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Questions about an order?",
+              "bn": "অর্ডার নিয়ে প্রশ্ন?"
+            },
+            "body": {
+              "en": "Call 01710-000111 or message us on Facebook.",
+              "bn": "০১৭১০-০০০১১১ নম্বরে ফোন করুন অথবা ফেসবুকে মেসেজ দিন।"
+            },
+            "hours": {
+              "en": "Every day 9am–10pm",
+              "bn": "প্রতিদিন সকাল ৯টা–রাত ১০টা"
+            }
+          }
+        }
+      ]
+    },
+    "publishedDocument": {
+      "version": 1,
+      "header": {
+        "logoUrl": "/demo/store/logo.svg",
+        "showCatalog": true,
+        "showCart": true
+      },
+      "footer": {
+        "text": {
+          "en": "Shapla Mart · Fresh groceries and daily needs in Dhanmondi since 2019.",
+          "bn": "শাপলা মার্ট · ২০১৯ সাল থেকে ধানমন্ডিতে তাজা মুদি ও দৈনন্দিন পণ্য।"
+        },
+        "showContact": true
+      },
+      "sections": [
+        {
+          "id": "sec_delivery_text",
+          "type": "imageText",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Delivery and ordering",
+              "bn": "ডেলিভারি ও অর্ডার"
+            },
+            "body": {
+              "en": "We deliver across Dhaka. Inside Dhanmondi, Lalmatia and Mohammadpur: ৳60, free above ৳1,500. Other areas: ৳100 via courier, 1–2 days. Orders placed before 4pm are delivered the same evening. Pay cash on delivery.",
+              "bn": "আমরা সারা ঢাকায় ডেলিভারি দিই। ধানমন্ডি, লালমাটিয়া ও মোহাম্মদপুরে ৳৬০, ৳১,৫০০-এর বেশি হলে ফ্রি। অন্যান্য এলাকায় কুরিয়ারে ৳১০০, ১–২ দিন। বিকেল ৪টার আগে অর্ডার করলে সেদিন সন্ধ্যায় ডেলিভারি। ক্যাশ অন ডেলিভারি।"
+            },
+            "imageUrl": "/demo/store/delivery.svg",
+            "imageAlt": {
+              "en": "Delivery rider",
+              "bn": "ডেলিভারি রাইডার"
+            },
+            "imagePosition": "right"
+          }
+        },
+        {
+          "id": "sec_delivery_hours",
+          "type": "contactHours",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Questions about an order?",
+              "bn": "অর্ডার নিয়ে প্রশ্ন?"
+            },
+            "body": {
+              "en": "Call 01710-000111 or message us on Facebook.",
+              "bn": "০১৭১০-০০০১১১ নম্বরে ফোন করুন অথবা ফেসবুকে মেসেজ দিন।"
+            },
+            "hours": {
+              "en": "Every day 9am–10pm",
+              "bn": "প্রতিদিন সকাল ৯টা–রাত ১০টা"
+            }
+          }
+        }
+      ]
+    },
+    "draftVersion": 2,
+    "publishedVersion": 2,
+    "publishedAt": "2026-11-23T12:00:00.000Z",
+    "updatedAt": "2026-11-30T11:00:00.000Z",
+    "lifecycleStatus": "published"
+  },
+  {
+    "id": "page_festival",
+    "siteId": "site_demo",
+    "title": "Festival offer",
+    "slug": "festival-offer",
+    "pageType": "promotion",
+    "status": "draft",
+    "isHomePage": false,
+    "includeInNavigation": false,
+    "navigationLabel": {
+      "en": "Festival offer",
+      "bn": "উৎসবের অফার"
+    },
+    "navigationOrder": 3,
+    "enabledLocales": [
+      "en",
+      "bn"
+    ],
+    "seoSettings": {
+      "title": {
+        "en": "Festival bazar offer",
+        "bn": "উৎসবের বাজার অফার"
+      },
+      "description": {
+        "en": "Seasonal bundles on rice, oil and spices."
+      }
+    },
+    "draftDocument": {
+      "version": 1,
+      "header": {
+        "logoUrl": "/demo/store/logo.svg",
+        "showCatalog": true,
+        "showCart": true
+      },
+      "footer": {
+        "text": {
+          "en": "Shapla Mart · Fresh groceries and daily needs in Dhanmondi since 2019.",
+          "bn": "শাপলা মার্ট · ২০১৯ সাল থেকে ধানমন্ডিতে তাজা মুদি ও দৈনন্দিন পণ্য।"
+        },
+        "showContact": true
+      },
+      "sections": [
+        {
+          "id": "sec_eid_banner",
+          "type": "promotionalBanner",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Festival bazar — up to 10% off",
+              "bn": "উৎসবের বাজার — ১০% পর্যন্ত ছাড়"
+            },
+            "body": {
+              "en": "Aromatic rice, sugar, oil and spices bundled for the festival. Add the exact dates and terms before publishing."
+            },
+            "ctaLabel": {
+              "en": "Shop the bundle"
+            },
+            "ctaHref": "/catalog"
+          }
+        },
+        {
+          "id": "sec_eid_products",
+          "type": "productGrid",
+          "visible": true,
+          "content": {
+            "title": {
+              "en": "Festival essentials",
+              "bn": "উৎসবের প্রয়োজনীয় পণ্য"
+            },
+            "productLimit": 8,
+            "productSort": "priceDesc"
+          }
+        }
+      ]
+    },
+    "draftVersion": 1,
+    "updatedAt": "2026-11-29T11:00:00.000Z",
+    "lifecycleStatus": "draft"
+  }
+]

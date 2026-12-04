@@ -1,0 +1,81 @@
+[
+  {
+    "id": "plan_trial",
+    "name": "Trial",
+    "planType": "trial",
+    "description": "Try every feature free for 14 days.",
+    "price": 0,
+    "currency": "BDT",
+    "durationDays": 14,
+    "features": [
+      "POS and inventory",
+      "Up to 2 staff",
+      "Hosted storefront preview",
+      "Email support"
+    ],
+    "maxUsers": 2,
+    "maxInventoryItems": 100,
+    "isActive": true,
+    "isPopular": false
+  },
+  {
+    "id": "plan_basic",
+    "name": "Basic",
+    "planType": "basic",
+    "description": "For a single counter getting organised.",
+    "price": 990,
+    "currency": "BDT",
+    "durationDays": 30,
+    "features": [
+      "POS, inventory and orders",
+      "Up to 3 staff",
+      "Customers and suppliers",
+      "Basic reports"
+    ],
+    "maxUsers": 3,
+    "maxInventoryItems": 1000,
+    "isActive": true,
+    "isPopular": false
+  },
+  {
+    "id": "plan_premium",
+    "name": "Premium",
+    "planType": "premium",
+    "description": "For shops selling in-store and online.",
+    "price": 2490,
+    "currency": "BDT",
+    "durationDays": 30,
+    "features": [
+      "Everything in Basic",
+      "Bilingual storefront with AI drafting",
+      "Courier integrations",
+      "HRM and payroll",
+      "Voice commands",
+      "Up to 10 staff"
+    ],
+    "maxUsers": 10,
+    "maxInventoryItems": 10000,
+    "isActive": true,
+    "isPopular": true
+  },
+  {
+    "id": "plan_enterprise",
+    "name": "Enterprise",
+    "planType": "enterprise",
+    "description": "For multi-branch and high-volume businesses.",
+    "price": 5990,
+    "currency": "BDT",
+    "durationDays": 30,
+    "features": [
+      "Everything in Premium",
+      "Unlimited staff",
+      "Priority support",
+      "Custom domain",
+      "Advanced permissions"
+    ],
+    "maxUsers": null,
+    "maxInventoryItems": null,
+    "isActive": true,
+    "isPopular": false
+  }
+]

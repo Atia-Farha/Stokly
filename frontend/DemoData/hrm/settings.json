@@ -1,0 +1,17 @@
+{
+  "id": "hrm_settings",
+  "timezone": "Asia/Dhaka",
+  "currencyCode": "BDT",
+  "workDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "workStartTime": "10:00",
+  "workEndTime": "20:00",
+  "graceMinutes": 15,
+  "isConfigured": true
+}

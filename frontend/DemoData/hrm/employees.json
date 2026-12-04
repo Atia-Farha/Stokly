@@ -1,0 +1,78 @@
+[
+  {
+    "id": "emp_1",
+    "employeeCode": "E-001",
+    "firstName": "Tanvir",
+    "lastName": "Hasan",
+    "email": "tanvir@shaplamart.demo",
+    "phone": "01685-253769",
+    "joiningDate": "2025-04-03",
+    "status": "active",
+    "departmentId": "dep_1",
+    "designationId": "des_1",
+    "linkedUserId": "usr_staff_1"
+  },
+  {
+    "id": "emp_2",
+    "employeeCode": "E-002",
+    "firstName": "Mitu",
+    "lastName": "Akter",
+    "email": "mitu@shaplamart.demo",
+    "phone": "01693-656600",
+    "joiningDate": "2025-06-12",
+    "status": "active",
+    "departmentId": "dep_2",
+    "designationId": "des_3",
+    "linkedUserId": "usr_staff_2"
+  },
+  {
+    "id": "emp_3",
+    "employeeCode": "E-003",
+    "firstName": "Rafiq",
+    "lastName": "Islam",
+    "email": "rafiq@shaplamart.demo",
+    "phone": "01659-503218",
+    "joiningDate": "2026-02-07",
+    "status": "active",
+    "departmentId": "dep_3",
+    "designationId": "des_4",
+    "linkedUserId": "usr_staff_3"
+  },
+  {
+    "id": "emp_4",
+    "employeeCode": "E-004",
+    "firstName": "Sumaiya",
+    "lastName": "Khan",
+    "email": "sumaiya@shaplamart.demo",
+    "phone": "01669-667490",
+    "joiningDate": "2026-05-08",
+    "status": "active",
+    "departmentId": "dep_1",
+    "designationId": "des_2"
+  },
+  {
+    "id": "emp_5",
+    "employeeCode": "E-005",
+    "firstName": "Jahid",
+    "lastName": "Hossain",
+    "email": "jahid@shaplamart.demo",
+    "phone": "01671-263801",
+    "joiningDate": "2025-01-03",
+    "status": "active",
+    "departmentId": "dep_4",
+    "designationId": "des_5"
+  },
+  {
+    "id": "emp_6",
+    "employeeCode": "E-006",
+    "firstName": "Farhana",
+    "lastName": "Yasmin",
+    "email": "farhana@shaplamart.demo",
+    "phone": "01647-478723",
+    "joiningDate": "2025-08-11",
+    "status": "inactive",
+    "departmentId": "dep_1",
+    "designationId": "des_2",
+    "notes": "On extended leave since last month."
+  }
+]

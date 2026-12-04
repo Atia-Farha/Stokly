@@ -1,0 +1,6 @@
+{
+  "pricePerSms": 0.5,
+  "minimumPurchase": 100,
+  "maximumPurchase": 100000,
+  "isEnabled": true
+}

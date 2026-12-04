@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Weekend combo banner">
+  <rect width="1200" height="480" fill="#0f766e"/><circle cx="1050" cy="80" r="200" fill="#f59e0b" opacity=".35"/>
+  <text x="80" y="210" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="76" fill="#fef3c7">Weekend combo</text>
+  <text x="80" y="300" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="44" fill="#fff">Rice + oil + dal — save Tk 80</text>
+</svg>

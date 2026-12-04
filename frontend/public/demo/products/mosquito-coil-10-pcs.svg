@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Mosquito Coil (10 pcs)">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6f6ef"/><stop offset="1" stop-color="#d4e4dd"/></linearGradient></defs>
+  <rect width="400" height="400" rx="36" fill="url(#g)"/>
+  <ellipse cx="200" cy="360" rx="120" ry="14" fill="#000" opacity=".08"/>
+  <path d="M112 130l88-36 88 36v196l-88 30-88-30z" fill="#2f855a"/><path d="M112 130l88 32 88-32-88-36z" fill="#52a87d"/><path d="M200 162v194l88-30V130z" fill="#11673c"/><rect x="122" y="206" width="70" height="56" rx="8" fill="#fff" opacity=".92"/>
+  <text x="157" y="240" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="16" fill="#075d32">COIL</text>
+</svg>

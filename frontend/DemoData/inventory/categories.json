@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cat_1",
+    "name": "Groceries",
+    "description": "Rice, lentils, oil, flour and kitchen staples",
+    "image": "/demo/categories/groceries.svg",
+    "isActive": true,
+    "sortOrder": 0,
+    "createdAt": "2025-10-30T05:00:00.000Z",
+    "updatedAt": "2025-10-30T05:00:00.000Z"
+  },
+  {
+    "id": "cat_2",
+    "name": "Fresh & Dairy",
+    "description": "Milk, eggs, yogurt and butter",
+    "image": "/demo/categories/fresh-dairy.svg",
+    "isActive": true,
+    "sortOrder": 1,
+    "createdAt": "2025-10-30T05:00:00.000Z",
+    "updatedAt": "2025-10-30T05:00:00.000Z"
+  },
+  {
+    "id": "cat_3",
+    "name": "Snacks & Drinks",
+    "description": "Chips, biscuits, juice, tea and water",
+    "image": "/demo/categories/snacks-drinks.svg",
+    "isActive": true,
+    "sortOrder": 2,
+    "createdAt": "2025-10-30T05:00:00.000Z",
+    "updatedAt": "2025-10-30T05:00:00.000Z"
+  },
+  {
+    "id": "cat_4",
+    "name": "Home Care",
+    "description": "Cleaning and household essentials",
+    "image": "/demo/categories/home-care.svg",
+    "isActive": true,
+    "sortOrder": 3,
+    "createdAt": "2025-10-30T05:00:00.000Z",
+    "updatedAt": "2025-10-30T05:00:00.000Z"
+  },
+  {
+    "id": "cat_5",
+    "name": "Personal Care",
+    "description": "Soap, shampoo, oral and skin care",
+    "image": "/demo/categories/personal-care.svg",
+    "isActive": true,
+    "sortOrder": 4,
+    "createdAt": "2025-10-30T05:00:00.000Z",
+    "updatedAt": "2025-10-30T05:00:00.000Z"
+  }
+]

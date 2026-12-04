@@ -1,0 +1,54 @@
+{
+  "id": "site_demo",
+  "slug": "demo",
+  "name": "Shapla Mart",
+  "logo": "/demo/store/logo.svg",
+  "status": "published",
+  "enabledLocales": [
+    "en",
+    "bn"
+  ],
+  "defaultLocale": "en",
+  "aiEnabled": true,
+  "themeTokens": {
+    "primary": "#0f766e",
+    "accent": "#f59e0b",
+    "font": "manrope",
+    "radius": "12px"
+  },
+  "seoSettings": {
+    "title": {
+      "en": "Shapla Mart — Fresh groceries delivered in Dhanmondi",
+      "bn": "শাপলা মার্ট — ধানমন্ডিতে তাজা বাজার ডেলিভারি"
+    },
+    "description": {
+      "en": "Order rice, dal, oil, dairy and home essentials online. Same-day delivery, cash on delivery.",
+      "bn": "অনলাইনে চাল, ডাল, তেল, দুধ ও ঘরের প্রয়োজনীয় পণ্য অর্ডার করুন। একই দিনে ডেলিভারি, ক্যাশ অন ডেলিভারি।"
+    }
+  },
+  "orderSettings": {
+    "deliveryFee": 60,
+    "phone": "01710-000111",
+    "email": "hello@shaplamart.demo",
+    "address": {
+      "en": "House 12, Road 5, Dhanmondi, Dhaka",
+      "bn": "বাড়ি ১২, রোড ৫, ধানমন্ডি, ঢাকা"
+    }
+  },
+  "freeDeliveryThreshold": 1500,
+  "draftVersion": 6,
+  "publishedVersion": 6,
+  "publishedAt": "2026-11-29T12:00:00.000Z",
+  "ordering": {
+    "enabled": true
+  },
+  "orderingEnabled": true,
+  "setupProgress": {
+    "address": true,
+    "branding": true,
+    "products": true,
+    "delivery": true,
+    "review": true,
+    "publish": true
+  }
+}

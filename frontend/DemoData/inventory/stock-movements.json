@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "mov_0001",
+    "productId": "prd_001",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 360,
+    "reference": "PO-284",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T07:04:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0002",
+    "productId": "prd_001",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T06:31:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0003",
+    "productId": "prd_001",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 360,
+    "reference": "PO-569",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T11:31:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0004",
+    "productId": "prd_001",
+    "type": "sale",
+    "quantity": -20,
+    "previousStock": 68,
+    "newStock": 48,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T13:26:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0005",
+    "productId": "prd_002",
+    "type": "purchase",
+    "quantity": 120,
+    "previousStock": 0,
+    "newStock": 120,
+    "unitCost": 118,
+    "reference": "PO-399",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T09:26:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0006",
+    "productId": "prd_002",
+    "type": "sale",
+    "quantity": -54,
+    "previousStock": 120,
+    "newStock": 66,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T06:36:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0007",
+    "productId": "prd_002",
+    "type": "purchase",
+    "quantity": 36,
+    "previousStock": 66,
+    "newStock": 102,
+    "unitCost": 118,
+    "reference": "PO-562",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T07:17:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0008",
+    "productId": "prd_002",
+    "type": "sale",
+    "quantity": -38,
+    "previousStock": 102,
+    "newStock": 64,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T11:41:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0009",
+    "productId": "prd_003",
+    "type": "purchase",
+    "quantity": 96,
+    "previousStock": 0,
+    "newStock": 96,
+    "unitCost": 302,
+    "reference": "PO-298",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T04:12:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0010",
+    "productId": "prd_003",
+    "type": "sale",
+    "quantity": -43,
+    "previousStock": 96,
+    "newStock": 53,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T06:25:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0011",
+    "productId": "prd_003",
+    "type": "purchase",
+    "quantity": 29,
+    "previousStock": 53,
+    "newStock": 82,
+    "unitCost": 302,
+    "reference": "PO-521",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T05:21:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0012",
+    "productId": "prd_003",
+    "type": "damage",
+    "quantity": -2,
+    "previousStock": 82,
+    "newStock": 80,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T08:16:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0013",
+    "productId": "prd_003",
+    "type": "sale",
+    "quantity": -74,
+    "previousStock": 80,
+    "newStock": 6,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T07:13:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0014",
+    "productId": "prd_004",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 108,
+    "reference": "PO-399",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T04:43:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0015",
+    "productId": "prd_004",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T07:05:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0016",
+    "productId": "prd_004",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 108,
+    "reference": "PO-547",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T04:41:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0017",
+    "productId": "prd_004",
+    "type": "damage",
+    "quantity": -3,
+    "previousStock": 68,
+    "newStock": 65,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T06:14:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0018",
+    "productId": "prd_004",
+    "type": "sale",
+    "quantity": -25,
+    "previousStock": 65,
+    "newStock": 40,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T11:55:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0019",
+    "productId": "prd_005",
+    "type": "purchase",
+    "quantity": 160,
+    "previousStock": 0,
+    "newStock": 160,
+    "unitCost": 33,
+    "reference": "PO-372",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T13:25:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0020",
+    "productId": "prd_005",
+    "type": "sale",
+    "quantity": -72,
+    "previousStock": 160,
+    "newStock": 88,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T10:12:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0021",
+    "productId": "prd_005",
+    "type": "purchase",
+    "quantity": 48,
+    "previousStock": 88,
+    "newStock": 136,
+    "unitCost": 33,
+    "reference": "PO-594",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T05:13:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0022",
+    "productId": "prd_005",
+    "type": "sale",
+    "quantity": -46,
+    "previousStock": 136,
+    "newStock": 90,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T10:50:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0023",
+    "productId": "prd_006",
+    "type": "purchase",
+    "quantity": 120,
+    "previousStock": 0,
+    "newStock": 120,
+    "unitCost": 118,
+    "reference": "PO-303",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T10:54:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0024",
+    "productId": "prd_006",
+    "type": "sale",
+    "quantity": -54,
+    "previousStock": 120,
+    "newStock": 66,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T05:38:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0025",
+    "productId": "prd_006",
+    "type": "purchase",
+    "quantity": 36,
+    "previousStock": 66,
+    "newStock": 102,
+    "unitCost": 118,
+    "reference": "PO-463",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T07:57:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0026",
+    "productId": "prd_006",
+    "type": "damage",
+    "quantity": -3,
+    "previousStock": 102,
+    "newStock": 99,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T05:28:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0027",
+    "productId": "prd_006",
+    "type": "sale",
+    "quantity": -99,
+    "previousStock": 99,
+    "newStock": 0,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T07:00:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0028",
+    "productId": "prd_007",
+    "type": "purchase",
+    "quantity": 64,
+    "previousStock": 0,
+    "newStock": 64,
+    "unitCost": 72,
+    "reference": "PO-360",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T04:24:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0029",
+    "productId": "prd_007",
+    "type": "sale",
+    "quantity": -29,
+    "previousStock": 64,
+    "newStock": 35,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T13:21:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0030",
+    "productId": "prd_007",
+    "type": "purchase",
+    "quantity": 19,
+    "previousStock": 35,
+    "newStock": 54,
+    "unitCost": 72,
+    "reference": "PO-582",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T12:36:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0031",
+    "productId": "prd_007",
+    "type": "sale",
+    "quantity": -19,
+    "previousStock": 54,
+    "newStock": 35,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T04:51:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0032",
+    "productId": "prd_008",
+    "type": "purchase",
+    "quantity": 64,
+    "previousStock": 0,
+    "newStock": 64,
+    "unitCost": 138,
+    "reference": "PO-337",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T04:58:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0033",
+    "productId": "prd_008",
+    "type": "sale",
+    "quantity": -29,
+    "previousStock": 64,
+    "newStock": 35,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T12:10:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0034",
+    "productId": "prd_008",
+    "type": "purchase",
+    "quantity": 19,
+    "previousStock": 35,
+    "newStock": 54,
+    "unitCost": 138,
+    "reference": "PO-453",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T06:41:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0035",
+    "productId": "prd_008",
+    "type": "damage",
+    "quantity": -3,
+    "previousStock": 54,
+    "newStock": 51,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T10:14:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0036",
+    "productId": "prd_008",
+    "type": "sale",
+    "quantity": -23,
+    "previousStock": 51,
+    "newStock": 28,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T13:49:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0037",
+    "productId": "prd_009",
+    "type": "purchase",
+    "quantity": 96,
+    "previousStock": 0,
+    "newStock": 96,
+    "unitCost": 80,
+    "reference": "PO-287",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T08:10:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0038",
+    "productId": "prd_009",
+    "type": "sale",
+    "quantity": -43,
+    "previousStock": 96,
+    "newStock": 53,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T07:36:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0039",
+    "productId": "prd_009",
+    "type": "purchase",
+    "quantity": 29,
+    "previousStock": 53,
+    "newStock": 82,
+    "unitCost": 80,
+    "reference": "PO-487",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T05:38:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0040",
+    "productId": "prd_009",
+    "type": "damage",
+    "quantity": -3,
+    "previousStock": 82,
+    "newStock": 79,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T08:34:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0041",
+    "productId": "prd_009",
+    "type": "sale",
+    "quantity": -49,
+    "previousStock": 79,
+    "newStock": 30,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T11:50:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0042",
+    "productId": "prd_010",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 140,
+    "reference": "PO-358",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T05:20:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0043",
+    "productId": "prd_010",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T11:46:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0044",
+    "productId": "prd_010",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 140,
+    "reference": "PO-546",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T05:40:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0045",
+    "productId": "prd_010",
+    "type": "sale",
+    "quantity": -46,
+    "previousStock": 68,
+    "newStock": 22,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T05:30:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0046",
+    "productId": "prd_011",
+    "type": "purchase",
+    "quantity": 60,
+    "previousStock": 0,
+    "newStock": 60,
+    "unitCost": 85,
+    "reference": "PO-310",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T08:58:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0047",
+    "productId": "prd_011",
+    "type": "sale",
+    "quantity": -27,
+    "previousStock": 60,
+    "newStock": 33,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T10:02:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0048",
+    "productId": "prd_011",
+    "type": "purchase",
+    "quantity": 18,
+    "previousStock": 33,
+    "newStock": 51,
+    "unitCost": 85,
+    "reference": "PO-432",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T09:03:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0049",
+    "productId": "prd_011",
+    "type": "sale",
+    "quantity": -47,
+    "previousStock": 51,
+    "newStock": 4,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T10:04:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0050",
+    "productId": "prd_012",
+    "type": "purchase",
+    "quantity": 60,
+    "previousStock": 0,
+    "newStock": 60,
+    "unitCost": 215,
+    "reference": "PO-378",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T08:20:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0051",
+    "productId": "prd_012",
+    "type": "sale",
+    "quantity": -27,
+    "previousStock": 60,
+    "newStock": 33,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T13:31:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0052",
+    "productId": "prd_012",
+    "type": "purchase",
+    "quantity": 18,
+    "previousStock": 33,
+    "newStock": 51,
+    "unitCost": 215,
+    "reference": "PO-406",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T08:44:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0053",
+    "productId": "prd_012",
+    "type": "sale",
+    "quantity": -39,
+    "previousStock": 51,
+    "newStock": 12,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T12:32:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0054",
+    "productId": "prd_013",
+    "type": "purchase",
+    "quantity": 160,
+    "previousStock": 0,
+    "newStock": 160,
+    "unitCost": 38,
+    "reference": "PO-232",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T09:30:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0055",
+    "productId": "prd_013",
+    "type": "sale",
+    "quantity": -72,
+    "previousStock": 160,
+    "newStock": 88,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T05:45:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0056",
+    "productId": "prd_013",
+    "type": "purchase",
+    "quantity": 48,
+    "previousStock": 88,
+    "newStock": 136,
+    "unitCost": 38,
+    "reference": "PO-563",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T11:16:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0057",
+    "productId": "prd_013",
+    "type": "damage",
+    "quantity": -3,
+    "previousStock": 136,
+    "newStock": 133,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T13:39:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0058",
+    "productId": "prd_013",
+    "type": "sale",
+    "quantity": -58,
+    "previousStock": 133,
+    "newStock": 75,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T07:03:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0059",
+    "productId": "prd_014",
+    "type": "purchase",
+    "quantity": 120,
+    "previousStock": 0,
+    "newStock": 120,
+    "unitCost": 45,
+    "reference": "PO-264",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T12:32:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0060",
+    "productId": "prd_014",
+    "type": "sale",
+    "quantity": -54,
+    "previousStock": 120,
+    "newStock": 66,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T12:03:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0061",
+    "productId": "prd_014",
+    "type": "purchase",
+    "quantity": 36,
+    "previousStock": 66,
+    "newStock": 102,
+    "unitCost": 45,
+    "reference": "PO-579",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T07:33:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0062",
+    "productId": "prd_014",
+    "type": "sale",
+    "quantity": -44,
+    "previousStock": 102,
+    "newStock": 58,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T05:00:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0063",
+    "productId": "prd_015",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 95,
+    "reference": "PO-272",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T05:23:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0064",
+    "productId": "prd_015",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T12:39:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0065",
+    "productId": "prd_015",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 95,
+    "reference": "PO-570",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T08:06:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0066",
+    "productId": "prd_015",
+    "type": "sale",
+    "quantity": -32,
+    "previousStock": 68,
+    "newStock": 36,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T11:27:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0067",
+    "productId": "prd_016",
+    "type": "purchase",
+    "quantity": 240,
+    "previousStock": 0,
+    "newStock": 240,
+    "unitCost": 22,
+    "reference": "PO-356",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T08:17:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0068",
+    "productId": "prd_016",
+    "type": "sale",
+    "quantity": -108,
+    "previousStock": 240,
+    "newStock": 132,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T05:37:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0069",
+    "productId": "prd_016",
+    "type": "purchase",
+    "quantity": 72,
+    "previousStock": 132,
+    "newStock": 204,
+    "unitCost": 22,
+    "reference": "PO-465",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T08:36:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0070",
+    "productId": "prd_016",
+    "type": "sale",
+    "quantity": -84,
+    "previousStock": 204,
+    "newStock": 120,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T05:58:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0071",
+    "productId": "prd_017",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 128,
+    "reference": "PO-309",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T08:03:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0072",
+    "productId": "prd_017",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T07:34:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0073",
+    "productId": "prd_017",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 128,
+    "reference": "PO-556",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T07:42:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0074",
+    "productId": "prd_017",
+    "type": "damage",
+    "quantity": -3,
+    "previousStock": 68,
+    "newStock": 65,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T07:58:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0075",
+    "productId": "prd_017",
+    "type": "sale",
+    "quantity": -62,
+    "previousStock": 65,
+    "newStock": 3,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T08:25:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0076",
+    "productId": "prd_018",
+    "type": "purchase",
+    "quantity": 64,
+    "previousStock": 0,
+    "newStock": 64,
+    "unitCost": 190,
+    "reference": "PO-237",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T06:53:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0077",
+    "productId": "prd_018",
+    "type": "sale",
+    "quantity": -29,
+    "previousStock": 64,
+    "newStock": 35,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T11:24:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0078",
+    "productId": "prd_018",
+    "type": "purchase",
+    "quantity": 19,
+    "previousStock": 35,
+    "newStock": 54,
+    "unitCost": 190,
+    "reference": "PO-491",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T10:52:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0079",
+    "productId": "prd_018",
+    "type": "sale",
+    "quantity": -28,
+    "previousStock": 54,
+    "newStock": 26,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T05:06:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0080",
+    "productId": "prd_019",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 52,
+    "reference": "PO-320",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T04:17:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0081",
+    "productId": "prd_019",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T09:15:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0082",
+    "productId": "prd_019",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 52,
+    "reference": "PO-565",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T07:18:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0083",
+    "productId": "prd_019",
+    "type": "sale",
+    "quantity": -28,
+    "previousStock": 68,
+    "newStock": 40,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T09:07:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0084",
+    "productId": "prd_020",
+    "type": "purchase",
+    "quantity": 64,
+    "previousStock": 0,
+    "newStock": 64,
+    "unitCost": 88,
+    "reference": "PO-327",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T08:06:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0085",
+    "productId": "prd_020",
+    "type": "sale",
+    "quantity": -29,
+    "previousStock": 64,
+    "newStock": 35,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T07:01:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0086",
+    "productId": "prd_020",
+    "type": "purchase",
+    "quantity": 19,
+    "previousStock": 35,
+    "newStock": 54,
+    "unitCost": 88,
+    "reference": "PO-511",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T09:52:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0087",
+    "productId": "prd_020",
+    "type": "sale",
+    "quantity": -21,
+    "previousStock": 54,
+    "newStock": 33,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T05:46:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0088",
+    "productId": "prd_021",
+    "type": "purchase",
+    "quantity": 64,
+    "previousStock": 0,
+    "newStock": 64,
+    "unitCost": 124,
+    "reference": "PO-205",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T11:11:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0089",
+    "productId": "prd_021",
+    "type": "sale",
+    "quantity": -29,
+    "previousStock": 64,
+    "newStock": 35,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T09:31:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0090",
+    "productId": "prd_021",
+    "type": "purchase",
+    "quantity": 19,
+    "previousStock": 35,
+    "newStock": 54,
+    "unitCost": 124,
+    "reference": "PO-519",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T09:20:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0091",
+    "productId": "prd_021",
+    "type": "sale",
+    "quantity": -25,
+    "previousStock": 54,
+    "newStock": 29,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T11:11:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0092",
+    "productId": "prd_022",
+    "type": "purchase",
+    "quantity": 60,
+    "previousStock": 0,
+    "newStock": 60,
+    "unitCost": 150,
+    "reference": "PO-302",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T08:57:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0093",
+    "productId": "prd_022",
+    "type": "sale",
+    "quantity": -27,
+    "previousStock": 60,
+    "newStock": 33,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T10:48:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0094",
+    "productId": "prd_022",
+    "type": "purchase",
+    "quantity": 18,
+    "previousStock": 33,
+    "newStock": 51,
+    "unitCost": 150,
+    "reference": "PO-532",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T07:22:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0095",
+    "productId": "prd_022",
+    "type": "sale",
+    "quantity": -49,
+    "previousStock": 51,
+    "newStock": 2,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T04:50:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0096",
+    "productId": "prd_023",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 108,
+    "reference": "PO-337",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T13:02:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0097",
+    "productId": "prd_023",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T08:04:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0098",
+    "productId": "prd_023",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 108,
+    "reference": "PO-517",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T10:06:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0099",
+    "productId": "prd_023",
+    "type": "sale",
+    "quantity": -24,
+    "previousStock": 68,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T06:23:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0100",
+    "productId": "prd_024",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 64,
+    "reference": "PO-294",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T11:47:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0101",
+    "productId": "prd_024",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T11:59:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0102",
+    "productId": "prd_024",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 64,
+    "reference": "PO-436",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T12:50:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0103",
+    "productId": "prd_024",
+    "type": "sale",
+    "quantity": -68,
+    "previousStock": 68,
+    "newStock": 0,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T13:05:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0104",
+    "productId": "prd_025",
+    "type": "purchase",
+    "quantity": 80,
+    "previousStock": 0,
+    "newStock": 80,
+    "unitCost": 118,
+    "reference": "PO-379",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T10:53:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0105",
+    "productId": "prd_025",
+    "type": "sale",
+    "quantity": -36,
+    "previousStock": 80,
+    "newStock": 44,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T05:25:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0106",
+    "productId": "prd_025",
+    "type": "purchase",
+    "quantity": 24,
+    "previousStock": 44,
+    "newStock": 68,
+    "unitCost": 118,
+    "reference": "PO-591",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T10:32:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0107",
+    "productId": "prd_025",
+    "type": "sale",
+    "quantity": -30,
+    "previousStock": 68,
+    "newStock": 38,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T08:59:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0108",
+    "productId": "prd_026",
+    "type": "purchase",
+    "quantity": 64,
+    "previousStock": 0,
+    "newStock": 64,
+    "unitCost": 104,
+    "reference": "PO-220",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T13:10:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0109",
+    "productId": "prd_026",
+    "type": "sale",
+    "quantity": -29,
+    "previousStock": 64,
+    "newStock": 35,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T06:56:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0110",
+    "productId": "prd_026",
+    "type": "purchase",
+    "quantity": 19,
+    "previousStock": 35,
+    "newStock": 54,
+    "unitCost": 104,
+    "reference": "PO-455",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T07:12:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0111",
+    "productId": "prd_026",
+    "type": "damage",
+    "quantity": -3,
+    "previousStock": 54,
+    "newStock": 51,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T12:38:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0112",
+    "productId": "prd_026",
+    "type": "sale",
+    "quantity": -20,
+    "previousStock": 51,
+    "newStock": 31,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T04:50:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0113",
+    "productId": "prd_027",
+    "type": "purchase",
+    "quantity": 60,
+    "previousStock": 0,
+    "newStock": 60,
+    "unitCost": 262,
+    "reference": "PO-245",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T10:42:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0114",
+    "productId": "prd_027",
+    "type": "sale",
+    "quantity": -27,
+    "previousStock": 60,
+    "newStock": 33,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T08:57:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0115",
+    "productId": "prd_027",
+    "type": "purchase",
+    "quantity": 18,
+    "previousStock": 33,
+    "newStock": 51,
+    "unitCost": 262,
+    "reference": "PO-572",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T11:34:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0116",
+    "productId": "prd_027",
+    "type": "damage",
+    "quantity": -2,
+    "previousStock": 51,
+    "newStock": 49,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T11:58:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0117",
+    "productId": "prd_027",
+    "type": "sale",
+    "quantity": -32,
+    "previousStock": 49,
+    "newStock": 17,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T04:11:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0118",
+    "productId": "prd_028",
+    "type": "purchase",
+    "quantity": 60,
+    "previousStock": 0,
+    "newStock": 60,
+    "unitCost": 138,
+    "reference": "PO-251",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T05:29:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0119",
+    "productId": "prd_028",
+    "type": "sale",
+    "quantity": -27,
+    "previousStock": 60,
+    "newStock": 33,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T11:36:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0120",
+    "productId": "prd_028",
+    "type": "purchase",
+    "quantity": 18,
+    "previousStock": 33,
+    "newStock": 51,
+    "unitCost": 138,
+    "reference": "PO-575",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T11:53:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0121",
+    "productId": "prd_028",
+    "type": "sale",
+    "quantity": -27,
+    "previousStock": 51,
+    "newStock": 24,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T05:43:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0122",
+    "productId": "prd_029",
+    "type": "purchase",
+    "quantity": 60,
+    "previousStock": 0,
+    "newStock": 60,
+    "unitCost": 126,
+    "reference": "PO-215",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T13:34:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0123",
+    "productId": "prd_029",
+    "type": "sale",
+    "quantity": -27,
+    "previousStock": 60,
+    "newStock": 33,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T08:39:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0124",
+    "productId": "prd_029",
+    "type": "purchase",
+    "quantity": 18,
+    "previousStock": 33,
+    "newStock": 51,
+    "unitCost": 126,
+    "reference": "PO-533",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T09:05:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0125",
+    "productId": "prd_029",
+    "type": "damage",
+    "quantity": -2,
+    "previousStock": 51,
+    "newStock": 49,
+    "notes": "Damaged packaging written off",
+    "createdAt": "2026-11-19T07:05:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0126",
+    "productId": "prd_029",
+    "type": "sale",
+    "quantity": -44,
+    "previousStock": 49,
+    "newStock": 5,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T07:09:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0127",
+    "productId": "prd_030",
+    "type": "purchase",
+    "quantity": 60,
+    "previousStock": 0,
+    "newStock": 60,
+    "unitCost": 190,
+    "reference": "PO-390",
+    "notes": "Opening stock",
+    "createdAt": "2026-09-15T08:15:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0128",
+    "productId": "prd_030",
+    "type": "sale",
+    "quantity": -27,
+    "previousStock": 60,
+    "newStock": 33,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-10-25T07:10:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0129",
+    "productId": "prd_030",
+    "type": "purchase",
+    "quantity": 18,
+    "previousStock": 33,
+    "newStock": 51,
+    "unitCost": 190,
+    "reference": "PO-531",
+    "notes": "Supplier restock",
+    "createdAt": "2026-11-02T10:54:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  },
+  {
+    "id": "mov_0130",
+    "productId": "prd_030",
+    "type": "sale",
+    "quantity": -37,
+    "previousStock": 51,
+    "newStock": 14,
+    "notes": "Counter and online sales (summary)",
+    "createdAt": "2026-12-01T10:13:00.000Z",
+    "user": {
+      "id": "usr_owner",
+      "email": "owner@shaplamart.demo",
+      "firstName": "Nadia",
+      "lastName": "Rahman"
+    }
+  }
+]

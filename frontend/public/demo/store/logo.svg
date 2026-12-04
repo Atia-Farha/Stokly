@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Shapla Mart">
+  <rect width="320" height="320" rx="72" fill="#0f766e"/>
+  <g transform="translate(160 176)" fill="#fef3c7">
+    <path d="M0-104c26 30 34 62 0 104-34-42-26-74 0-104z"/>
+    <path d="M0 0c-10-44-44-70-92-70 6 48 38 78 92 70z" opacity=".9"/>
+    <path d="M0 0c10-44 44-70 92-70-6 48-38 78-92 70z" opacity=".9"/>
+    <path d="M-110 20c40 22 180 22 220 0-12 34-56 56-110 56s-98-22-110-56z" fill="#f59e0b"/>
+  </g>
+</svg>

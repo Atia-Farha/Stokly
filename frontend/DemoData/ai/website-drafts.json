@@ -1,0 +1,158 @@
+{
+  "outlines": {
+    "home": [
+      "announcement",
+      "hero",
+      "categoryNavigation",
+      "productGrid",
+      "promotionalBanner",
+      "contactHours"
+    ],
+    "about": [
+      "hero",
+      "imageText",
+      "contactHours"
+    ],
+    "contact": [
+      "contactHours",
+      "imageText"
+    ],
+    "promotion": [
+      "promotionalBanner",
+      "productGrid",
+      "contactHours"
+    ],
+    "landing": [
+      "hero",
+      "productGrid",
+      "imageText"
+    ],
+    "delivery": [
+      "imageText",
+      "contactHours"
+    ],
+    "faq": [
+      "imageText",
+      "imageText",
+      "contactHours"
+    ],
+    "custom": [
+      "hero",
+      "imageText"
+    ]
+  },
+  "sections": {
+    "announcement": {
+      "title": {
+        "en": "{purpose}",
+        "bn": "{purposeBn}"
+      }
+    },
+    "hero": {
+      "title": {
+        "en": "{purpose}",
+        "bn": "{purposeBn}"
+      },
+      "body": {
+        "en": "Made for {audience}. Order from {shop} and get it delivered in {city}, cash on delivery.",
+        "bn": "{audienceBn} জন্য। {shopBn} থেকে অর্ডার করুন, {cityBn} ডেলিভারি, ক্যাশ অন ডেলিভারি।"
+      },
+      "ctaLabel": {
+        "en": "Shop now",
+        "bn": "এখনই কিনুন"
+      },
+      "ctaHref": "/catalog",
+      "imageUrl": "/demo/store/hero.svg",
+      "imageAlt": {
+        "en": "Featured products",
+        "bn": "নির্বাচিত পণ্য"
+      }
+    },
+    "categoryNavigation": {
+      "title": {
+        "en": "Shop by category",
+        "bn": "ক্যাটাগরি অনুযায়ী কিনুন"
+      }
+    },
+    "productGrid": {
+      "title": {
+        "en": "Picked for you",
+        "bn": "আপনার জন্য বাছাই"
+      },
+      "productLimit": 8,
+      "productSort": "newest"
+    },
+    "promotionalBanner": {
+      "title": {
+        "en": "Limited-time offer",
+        "bn": "সীমিত সময়ের অফার"
+      },
+      "body": {
+        "en": "Add the exact discount, dates and terms before publishing.",
+        "bn": "প্রকাশের আগে সঠিক ছাড়, তারিখ ও শর্ত যোগ করুন।"
+      },
+      "ctaLabel": {
+        "en": "View products",
+        "bn": "পণ্য দেখুন"
+      },
+      "ctaHref": "/catalog"
+    },
+    "imageText": {
+      "title": {
+        "en": "Why customers choose {shop}",
+        "bn": "কেন গ্রাহকরা {shopBn} বেছে নেন"
+      },
+      "body": {
+        "en": "Fair prices, fresh stock every morning and friendly same-day delivery across {city}.",
+        "bn": "ন্যায্য দাম, প্রতিদিন সকালে তাজা পণ্য এবং {cityBn} জুড়ে আন্তরিক একই দিনের ডেলিভারি।"
+      },
+      "imageUrl": "/demo/store/about.svg",
+      "imageAlt": {
+        "en": "Our shop",
+        "bn": "আমাদের দোকান"
+      },
+      "imagePosition": "right"
+    },
+    "contactHours": {
+      "title": {
+        "en": "Visit or call us",
+        "bn": "আসুন অথবা ফোন করুন"
+      },
+      "body": {
+        "en": "{address} · {phone}",
+        "bn": "{addressBn} · {phone}"
+      },
+      "hours": {
+        "en": "Saturday–Thursday 9am–10pm · Friday 3pm–10pm",
+        "bn": "শনি–বৃহস্পতি সকাল ৯টা–রাত ১০টা · শুক্রবার বিকেল ৩টা–রাত ১০টা"
+      }
+    }
+  },
+  "fieldActions": {
+    "improve": "{value} Fresh stock, fair prices and same-day delivery from {shop}.",
+    "shorten": "{short}",
+    "friendlier": "{value} We'd love to help — just call {phone}.",
+    "formal": "{value} For assistance, please contact {phone}."
+  },
+  "phrasebook": {
+    "Shop now": "এখনই কিনুন",
+    "View products": "পণ্য দেখুন",
+    "Browse products": "পণ্য দেখুন",
+    "Featured products": "নির্বাচিত পণ্য",
+    "Our story": "আমাদের গল্প",
+    "Visit or call us": "আসুন অথবা ফোন করুন",
+    "Shop by category": "ক্যাটাগরি অনুযায়ী কিনুন",
+    "Limited-time offer": "সীমিত সময়ের অফার",
+    "Free delivery": "ফ্রি ডেলিভারি",
+    "Cash on delivery": "ক্যাশ অন ডেলিভারি",
+    "Delivery and ordering": "ডেলিভারি ও অর্ডার",
+    "Contact and opening hours": "যোগাযোগ ও খোলার সময়",
+    "Frequently asked questions": "সাধারণ জিজ্ঞাসা",
+    "Shop the bundle": "বান্ডেল কিনুন",
+    "Festival bazar — up to 10% off": "উৎসবের বাজার — ১০% পর্যন্ত ছাড়",
+    "Add your main message": "আপনার মূল বার্তা লিখুন",
+    "Add your offer": "আপনার অফার লিখুন",
+    "What makes us different": "আমরা কেন আলাদা",
+    "Thank you for visiting.": "আমাদের সাইটে আসার জন্য ধন্যবাদ।"
+  }
+}

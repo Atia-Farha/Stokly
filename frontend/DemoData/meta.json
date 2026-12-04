@@ -1,0 +1,8 @@
+{
+  "anchorDate": "2026-12-04",
+  "description": "Demo data for Stokly. Every date is written relative to anchorDate and shifted to the current day when the app loads.",
+  "login": {
+    "email": "owner@shaplamart.demo",
+    "password": "demo1234"
+  }
+}

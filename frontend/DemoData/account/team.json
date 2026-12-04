@@ -1,0 +1,50 @@
+[
+  {
+    "id": "usr_owner",
+    "email": "owner@shaplamart.demo",
+    "firstName": "Nadia",
+    "lastName": "Rahman",
+    "role": "owner",
+    "status": "active",
+    "isEmailVerified": true,
+    "locale": "en",
+    "organizationId": "org_shapla",
+    "createdAt": "2025-10-10T05:00:00.000Z"
+  },
+  {
+    "id": "usr_staff_1",
+    "email": "tanvir@shaplamart.demo",
+    "firstName": "Tanvir",
+    "lastName": "Hasan",
+    "role": "staff",
+    "status": "active",
+    "isEmailVerified": true,
+    "locale": "en",
+    "organizationId": "org_shapla",
+    "createdAt": "2026-02-07T06:00:00.000Z"
+  },
+  {
+    "id": "usr_staff_2",
+    "email": "mitu@shaplamart.demo",
+    "firstName": "Mitu",
+    "lastName": "Akter",
+    "role": "staff",
+    "status": "active",
+    "isEmailVerified": true,
+    "locale": "en",
+    "organizationId": "org_shapla",
+    "createdAt": "2026-03-19T06:00:00.000Z"
+  },
+  {
+    "id": "usr_staff_3",
+    "email": "rafiq@shaplamart.demo",
+    "firstName": "Rafiq",
+    "lastName": "Islam",
+    "role": "staff",
+    "status": "active",
+    "isEmailVerified": true,
+    "locale": "en",
+    "organizationId": "org_shapla",
+    "createdAt": "2026-07-07T06:00:00.000Z"
+  }
+]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Shampoo 340ml">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1e9fb"/><stop offset="1" stop-color="#dfd7e9"/></linearGradient></defs>
+  <rect width="400" height="400" rx="36" fill="url(#g)"/>
+  <ellipse cx="200" cy="360" rx="120" ry="14" fill="#000" opacity=".08"/>
+  <rect x="178" y="66" width="44" height="30" rx="6" fill="#3e1994"/><path d="M170 96h60v34l26 30v178a14 14 0 0 1-14 14H158a14 14 0 0 1-14-14V160l26-30z" fill="#6b46c1"/><rect x="146" y="200" width="108" height="64" rx="10" fill="#fff" opacity=".92"/>
+  <text x="200" y="240" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="18" fill="#431e99">SHAMPOO</text>
+</svg>

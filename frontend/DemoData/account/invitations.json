@@ -1,0 +1,11 @@
+[
+  {
+    "id": "inv_1",
+    "email": "sumaiya@shaplamart.demo",
+    "role": "staff",
+    "status": "pending",
+    "expiresAt": "2026-12-09T06:00:00.000Z",
+    "invitedById": "usr_owner",
+    "createdAt": "2026-12-02T10:00:00.000Z"
+  }
+]
