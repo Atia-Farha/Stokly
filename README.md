@@ -8,6 +8,31 @@ https://github.com/user-attachments/assets/c9866432-aa6e-440a-99b3-bd2ba30cc211
 
 ---
 
+## Table of Contents
+
+- [1. Introduction](#1-introduction)
+  - [The Problem: Operational Chaos for Bangladeshi SMEs](#the-problem-operational-chaos-for-bangladeshi-smes)
+  - [The Solution: One Platform, Three Portals](#the-solution-one-platform-three-portals)
+- [2. How It Works & Tech](#2-how-it-works--tech)
+  - [End-to-End Flow](#end-to-end-flow)
+  - [Planned System Architecture](#planned-system-architecture)
+  - [Planned Tech Stack](#planned-tech-stack)
+  - [Run Locally](#run-locally)
+- [3. UN Goal (SDG) Alignment](#3-un-goal-sdg-alignment)
+  - [Primary: SDG 8 — Target 8.3](#primary-sdg-8--target-83)
+  - [Supporting: SDG 9 — Target 9.3](#supporting-sdg-9--target-93)
+  - [Supporting: SDG 12 — Target 12.5](#supporting-sdg-12--target-125)
+  - [Measurable Impact Indicators](#measurable-impact-indicators-tracked-in-stokly)
+- [4. Future Plan](#4-future-plan)
+  - [Business Model: B2B SaaS + Usage-Based Add-ons](#business-model-b2b-saas--usage-based-add-ons-validated-from-frontend)
+  - [Go-To-Market Strategy](#go-to-market-strategy)
+- [5. Key Features](#5-key-features)
+  - [Operations Workspace](#operations-workspace)
+  - [Public Storefront](#public-storefront)
+  - [Control Admin Portal](#control-admin-portal)
+- [7. AI Tools Used](#7-ai-tools-used)
+- [8. Conclusion](#8-conclusion)
+
 ## 1. Introduction
 
 ### The Problem: Operational Chaos for Bangladeshi SMEs
@@ -79,6 +104,10 @@ flowchart TD
 | **Payments** | bKash & SSLCommerz |
 | **Couriers & Messaging** | Steadfast, Pathao, Paperfly, BulkSMS BD & SMTP Email |
 | **Deployment** | Docker |
+
+### Run Locally
+
+Currently, this repository contains only the frontend prototype code. To run the frontend prototype locally, see [`/frontend/README.md`](/frontend/README.md)
 
 ---
 
