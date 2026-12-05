@@ -4,6 +4,8 @@
 
 *Stokly unifies POS, inventory, online storefront, voice AI, payroll, courier shipping, and local payments—so small businesses can stop juggling tools and start growing.*
 
+https://github.com/user-attachments/assets/c9866432-aa6e-440a-99b3-bd2ba30cc211
+
 ---
 
 ## 1. Introduction
@@ -169,7 +171,7 @@ Reduces paper waste via digital PDFs/SMS, and cuts dead-stock/spoilage through r
 | Main development & architecture | **Claude Code** |
 | Refactoring & code improvements | **Nemotron 3 Ultra** |
 | Pitch Deck creation | **Claude** |
-| Pitch Video's script and voice | **Vidsembly** |
+| Pitch Video's script & voice | **Vidsembly** |
 
 ---
 
