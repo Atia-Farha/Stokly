@@ -43,7 +43,7 @@ This fragmentation causes **lost revenue** (selling out-of-stock items), **high 
    - **Voice AI**: Speak naturally in Bangla or English to add products, build invoices, or ask *"What were my sales today?"* — uses browser mic + OpenAI with local keyword fallback.
    - **AI Website Builder & Social Studio**: Generates storefront pages, product descriptions, En↔Bn translations, quality checks, and ready-to-post social captions + promotional images.
 
-### System Architecture
+### Planned System Architecture
 
 Stokly is built as a **three-app web architecture** backed by a single relational database and external Bangladeshi & AI service providers:
 
@@ -66,7 +66,7 @@ flowchart TD
     BE -->|"Verification & Invites"| Email["SMTP Email"]
 ```
 
-### Tech Stack
+### Planned Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -119,8 +119,6 @@ Reduces paper waste via digital PDFs/SMS, and cuts dead-stock/spoilage through r
 | **Premium** | ৳2,490/mo | 30 days | 10 users, 10,000 items | In-store + online sellers (most popular) |
 | **Enterprise** | ৳5,990/mo | 30 days | Unlimited users & items | Multi-branch, high-volume |
 
-> **Validated from:** `frontend/DemoData/subscription/plans.json` — all prices in BDT, matching bKash/SSLCommerz checkout currency.
-
 **Pay-As-You-Go SMS Credits:** ৳0.50/SMS (min. 100 SMS / ৳50) — recurring high-margin micro-transaction stream.
 
 ### Go-To-Market Strategy
@@ -171,6 +169,7 @@ Reduces paper waste via digital PDFs/SMS, and cuts dead-stock/spoilage through r
 | Main development & architecture | **Claude Code** |
 | Refactoring & code improvements | **Nemotron 3 Ultra** |
 | Pitch Deck creation | **Claude** |
+| Pitch Video's script and voice | **Vidsembly** |
 
 ---
 
@@ -182,4 +181,4 @@ By unifying **in-store POS, online storefronts, Bangla/English Voice AI, AI mark
 
 ---
 
-Built for **Aethermind 2026** by Team **UIU_Standalone_Kernel**
+Built for _**Aethermind 2026**_ by Team _**UIU_Standalone_Kernel**_
