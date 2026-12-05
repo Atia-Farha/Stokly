@@ -1,3 +1,3 @@
-import { InventoryPage } from "@/features/inventory/inventory-page"
+import { InventoryPage } from '@/features/inventory/inventory-page';
 
-export default InventoryPage
+export default InventoryPage;

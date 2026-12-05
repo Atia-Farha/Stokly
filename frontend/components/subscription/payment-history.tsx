@@ -5,71 +5,63 @@ import { Download, CreditCard, Calendar, FileText, Loader2, Copy } from 'lucide-
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from '@/components/ui/table';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { subscriptionService } from '@/lib/subscription-service';
 import { formatEnUsDate } from '@/lib/date-utils';
 import { toast } from 'sonner';
 
 interface Payment {
-  id: string;
-  paymentId: string;
-  invoiceNumber: string;
-  amount: number;
-  currency: string;
-  status: string;
-  paymentMethod: string;
-  transactionId: string;
-  cardType?: string;
-  paymentDate: string;
-  createdAt: string;
+    id: string;
+    paymentId: string;
+    invoiceNumber: string;
+    amount: number;
+    currency: string;
+    status: string;
+    paymentMethod: string;
+    transactionId: string;
+    cardType?: string;
+    paymentDate: string;
+    createdAt: string;
 }
 
 interface PaymentHistoryProps {
-  payments: Payment[];
-  loading?: boolean;
+    payments: Payment[];
+    loading?: boolean;
 }
 
 export default function PaymentHistory({ payments, loading }: PaymentHistoryProps) {
-  const [downloadingId, setDownloadingId] = useState<string | null>(null);
+    const [downloadingId, setDownloadingId] = useState<string | null>(null);
 
-  const formatAmount = (amount: number, currency: string) => {
-    return `${currency} ${amount.toLocaleString()}`;
-  };
-
-  const getStatusBadge = (status: string) => {
-    const statusMap: Record<string, { label: string; className: string }> = {
-      COMPLETED: { label: 'Completed', className: 'bg-green-100 text-green-800' },
-      VALID: { label: 'Completed', className: 'bg-green-100 text-green-800' },
-      PENDING: { label: 'Pending', className: 'bg-yellow-100 text-yellow-800' },
-      FAILED: { label: 'Failed', className: 'bg-red-100 text-red-800' },
-      CANCELLED: { label: 'Cancelled', className: 'bg-gray-100 text-gray-800' },
+    const formatAmount = (amount: number, currency: string) => {
+        return `${currency} ${amount.toLocaleString()}`;
     };
 
-    const statusInfo = statusMap[status] || { label: status, className: 'bg-gray-100 text-gray-800' };
+    const getStatusBadge = (status: string) => {
+        const statusMap: Record<string, { label: string; className: string }> = {
+            COMPLETED: { label: 'Completed', className: 'bg-green-100 text-green-800' },
+            VALID: { label: 'Completed', className: 'bg-green-100 text-green-800' },
+            PENDING: { label: 'Pending', className: 'bg-yellow-100 text-yellow-800' },
+            FAILED: { label: 'Failed', className: 'bg-red-100 text-red-800' },
+            CANCELLED: { label: 'Cancelled', className: 'bg-gray-100 text-gray-800' },
+        };
 
-    return (
-      <Badge className={statusInfo.className}>
-        {statusInfo.label}
-      </Badge>
-    );
-  };
+        const statusInfo = statusMap[status] || {
+            label: status,
+            className: 'bg-gray-100 text-gray-800',
+        };
 
-  const handleDownloadInvoice = async (payment: Payment) => {
-    setDownloadingId(payment.id);
-    try {
-      // Fetch invoice data
-      const invoiceData = await subscriptionService.getInvoice(payment.id);
+        return <Badge className={statusInfo.className}>{statusInfo.label}</Badge>;
+    };
 
-      // Generate HTML invoice
-      const features = invoiceData.subscription.features?.join('; ') || '';
-      const htmlContent = `<!doctype html>
+    const handleDownloadInvoice = async (payment: Payment) => {
+        setDownloadingId(payment.id);
+        try {
+            // Fetch invoice data
+            const invoiceData = await subscriptionService.getInvoice(payment.id);
+
+            // Generate HTML invoice
+            const features = invoiceData.subscription.features?.join('; ') || '';
+            const htmlContent = `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -149,18 +141,26 @@ export default function PaymentHistory({ payments, loading }: PaymentHistoryProp
           <div style="margin-top:10px;color:var(--muted)">Method</div>
           <div style="font-weight:600">${invoiceData.paymentMethod}</div>
 
-          ${invoiceData.cardType ? `
+          ${
+              invoiceData.cardType
+                  ? `
           <div style="margin-top:8px;color:var(--muted)">Card Type</div>
           <div style="font-weight:600">${invoiceData.cardType}</div>
-          ` : ''}
+          `
+                  : ''
+          }
 
           <div style="margin-top:8px;color:var(--muted)">Status</div>
           <div class="chip" style="background:var(--accent);">${invoiceData.status}</div>
 
-          ${invoiceData.transactionId ? `
+          ${
+              invoiceData.transactionId
+                  ? `
           <div style="margin-top:12px;color:var(--muted)">Transaction ID</div>
           <div style="font-weight:600">${invoiceData.transactionId}</div>
-          ` : ''}
+          `
+                  : ''
+          }
 
           <div style="margin-top:12px;color:var(--muted)">Plan</div>
           <div style="font-weight:600">${invoiceData.subscription.planName}</div>
@@ -207,179 +207,162 @@ export default function PaymentHistory({ payments, loading }: PaymentHistoryProp
 </body>
 </html>`;
 
-      // Create a Blob and download as HTML
-      const blob = new Blob([htmlContent], { type: 'text/html' });
-      const url = window.URL.createObjectURL(blob);
-      
-      // Open in new window and trigger print dialog
-      const printWindow = window.open(url, '_blank');
-      
-      if (printWindow) {
-        printWindow.onload = () => {
-          // Wait a bit for styles to load, then print
-          setTimeout(() => {
-            printWindow.print();
-            // Clean up after print dialog is closed
-            setTimeout(() => {
-              printWindow.close();
-              window.URL.revokeObjectURL(url);
-            }, 100);
-          }, 250);
-        };
-      } else {
-        // Fallback: download as HTML if popup blocked
-        const link = document.createElement('a');
-        link.href = url;
-        link.download = `invoice-${invoiceData.invoiceNumber}.html`;
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-        window.URL.revokeObjectURL(url);
-        toast.info('Please allow popups to print directly, or use the downloaded HTML file.');
-      }
-      
-      toast.success('Invoice ready to print!');
-    } catch (error: any) {
-      const message = error.response?.data?.message || 'Failed to download invoice';
-      toast.error(message);
-    } finally {
-      setDownloadingId(null);
+            // Create a Blob and download as HTML
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = window.URL.createObjectURL(blob);
+
+            // Open in new window and trigger print dialog
+            const printWindow = window.open(url, '_blank');
+
+            if (printWindow) {
+                printWindow.onload = () => {
+                    // Wait a bit for styles to load, then print
+                    setTimeout(() => {
+                        printWindow.print();
+                        // Clean up after print dialog is closed
+                        setTimeout(() => {
+                            printWindow.close();
+                            window.URL.revokeObjectURL(url);
+                        }, 100);
+                    }, 250);
+                };
+            } else {
+                // Fallback: download as HTML if popup blocked
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = `invoice-${invoiceData.invoiceNumber}.html`;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                window.URL.revokeObjectURL(url);
+                toast.info('Please allow popups to print directly, or use the downloaded HTML file.');
+            }
+
+            toast.success('Invoice ready to print!');
+        } catch (error: any) {
+            const message = error.response?.data?.message || 'Failed to download invoice';
+            toast.error(message);
+        } finally {
+            setDownloadingId(null);
+        }
+    };
+
+    if (loading) {
+        return (
+            <Card className="bg-white dark:bg-gray-900">
+                <CardHeader>
+                    <CardTitle className="flex items-center gap-2 dark:text-gray-100">
+                        <FileText className="h-5 w-5" />
+                        Payment History
+                    </CardTitle>
+                    <CardDescription>View your past subscription payments</CardDescription>
+                </CardHeader>
+                <CardContent>
+                    <div className="flex items-center justify-center py-8">
+                        <Loader2 className="h-8 w-8 animate-spin text-gray-400" />
+                    </div>
+                </CardContent>
+            </Card>
+        );
     }
-  };
 
-  if (loading) {
-    return (
-      <Card className="bg-white dark:bg-gray-900">
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2 dark:text-gray-100">
-            <FileText className="h-5 w-5" />
-            Payment History
-          </CardTitle>
-          <CardDescription>View your past subscription payments</CardDescription>
-        </CardHeader>
-        <CardContent>
-          <div className="flex items-center justify-center py-8">
-            <Loader2 className="h-8 w-8 animate-spin text-gray-400" />
-          </div>
-        </CardContent>
-      </Card>
-    );
-  }
-
-  if (!payments || payments.length === 0) {
-    return (
-      <Card className="bg-white dark:bg-gray-900">
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2 dark:text-gray-100">
-            <FileText className="h-5 w-5" />
-            Payment History
-          </CardTitle>
-          <CardDescription>View your past subscription payments</CardDescription>
-        </CardHeader>
-        <CardContent>
-          <div className="text-center py-8">
-            <CreditCard className="h-12 w-12 mx-auto text-gray-400 mb-3" />
-            <p className="text-gray-500 dark:text-gray-400">No payment history found</p>
-            <p className="text-sm text-gray-400 dark:text-gray-500 mt-1">
-              Your subscription payments will appear here
-            </p>
-          </div>
-        </CardContent>
-      </Card>
-    );
-  }
-
-  return (
-    <Card className="bg-white dark:bg-gray-900">
-      <CardHeader>
-        <CardTitle className="flex items-center gap-2 dark:text-gray-100">
-          <FileText className="h-5 w-5" />
-          Payment History
-        </CardTitle>
-        <CardDescription>View and download invoices for your past payments</CardDescription>
-      </CardHeader>
-      <CardContent>
-        <div className="overflow-x-auto">
-          <Table>
-            <TableHeader>
-              <TableRow>
-                <TableHead>Date</TableHead>
-                <TableHead>Payment Method</TableHead>
-                <TableHead>Transaction ID</TableHead>
-                <TableHead>Amount</TableHead>
-                <TableHead>Status</TableHead>
-                <TableHead className="text-right">Actions</TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {payments.map((payment) => (
-                <TableRow key={payment.id}>
-                  <TableCell className="whitespace-nowrap">
-                    <div className="flex items-center gap-2">
-                      <Calendar className="h-4 w-4 text-gray-400" />
-                      {formatEnUsDate(payment.paymentDate)}
+    if (!payments || payments.length === 0) {
+        return (
+            <Card className="bg-white dark:bg-gray-900">
+                <CardHeader>
+                    <CardTitle className="flex items-center gap-2 dark:text-gray-100">
+                        <FileText className="h-5 w-5" />
+                        Payment History
+                    </CardTitle>
+                    <CardDescription>View your past subscription payments</CardDescription>
+                </CardHeader>
+                <CardContent>
+                    <div className="text-center py-8">
+                        <CreditCard className="h-12 w-12 mx-auto text-gray-400 mb-3" />
+                        <p className="text-gray-500 dark:text-gray-400">No payment history found</p>
+                        <p className="text-sm text-gray-400 dark:text-gray-500 mt-1">Your subscription payments will appear here</p>
                     </div>
-                  </TableCell>
-                  <TableCell>
-                    <div className="flex flex-col">
-                      <span>{payment.paymentMethod}</span>
-                      {payment.cardType && (
-                        <span className="text-xs text-gray-500">{payment.cardType}</span>
-                      )}
-                    </div>
-                  </TableCell>
-                  <TableCell className="font-mono text-sm">
-                    {payment.transactionId ? (
-                      <div className="flex items-center gap-2">
-                        <span>
-                          {payment.transactionId.length > 7
-                            ? `${payment.transactionId.slice(0, 3)}...${payment.transactionId.slice(-4)}`
-                            : payment.transactionId}
-                        </span>
-                        <Copy
-                          className="h-4 w-4 cursor-pointer text-gray-400 hover:text-gray-600"
-                          onClick={() => {
-                            navigator.clipboard.writeText(payment.transactionId);
-                            toast.success('Transaction ID copied!');
-                          }}
-                        />
-                      </div>
-                    ) : (
-                      '-'
-                    )}
-                  </TableCell>
-                  <TableCell className="font-semibold">
-                    {formatAmount(payment.amount, payment.currency)}
-                  </TableCell>
-                  <TableCell>
-                    {getStatusBadge(payment.status)}
-                  </TableCell>
-                  <TableCell className="text-right">
-                    <Button
-                      variant="outline"
-                      size="sm"
-                      onClick={() => handleDownloadInvoice(payment)}
-                      disabled={downloadingId === payment.id}
-                    >
-                      {downloadingId === payment.id ? (
-                        <>
-                          <Loader2 className="h-4 w-4 mr-2 animate-spin" />
-                          Downloading...
-                        </>
-                      ) : (
-                        <>
-                          <Download className="h-4 w-4 mr-2" />
-                          Invoice
-                        </>
-                      )}
-                    </Button>
-                  </TableCell>
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </div>
-      </CardContent>
-    </Card>
-  );
+                </CardContent>
+            </Card>
+        );
+    }
+
+    return (
+        <Card className="bg-white dark:bg-gray-900">
+            <CardHeader>
+                <CardTitle className="flex items-center gap-2 dark:text-gray-100">
+                    <FileText className="h-5 w-5" />
+                    Payment History
+                </CardTitle>
+                <CardDescription>View and download invoices for your past payments</CardDescription>
+            </CardHeader>
+            <CardContent>
+                <div className="overflow-x-auto">
+                    <Table>
+                        <TableHeader>
+                            <TableRow>
+                                <TableHead>Date</TableHead>
+                                <TableHead>Payment Method</TableHead>
+                                <TableHead>Transaction ID</TableHead>
+                                <TableHead>Amount</TableHead>
+                                <TableHead>Status</TableHead>
+                                <TableHead className="text-right">Actions</TableHead>
+                            </TableRow>
+                        </TableHeader>
+                        <TableBody>
+                            {payments.map((payment) => (
+                                <TableRow key={payment.id}>
+                                    <TableCell className="whitespace-nowrap">
+                                        <div className="flex items-center gap-2">
+                                            <Calendar className="h-4 w-4 text-gray-400" />
+                                            {formatEnUsDate(payment.paymentDate)}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell>
+                                        <div className="flex flex-col">
+                                            <span>{payment.paymentMethod}</span>
+                                            {payment.cardType && <span className="text-xs text-gray-500">{payment.cardType}</span>}
+                                        </div>
+                                    </TableCell>
+                                    <TableCell className="font-mono text-sm">
+                                        {payment.transactionId ? (
+                                            <div className="flex items-center gap-2">
+                                                <span>{payment.transactionId.length > 7 ? `${payment.transactionId.slice(0, 3)}...${payment.transactionId.slice(-4)}` : payment.transactionId}</span>
+                                                <Copy
+                                                    className="h-4 w-4 cursor-pointer text-gray-400 hover:text-gray-600"
+                                                    onClick={() => {
+                                                        navigator.clipboard.writeText(payment.transactionId);
+                                                        toast.success('Transaction ID copied!');
+                                                    }}
+                                                />
+                                            </div>
+                                        ) : (
+                                            '-'
+                                        )}
+                                    </TableCell>
+                                    <TableCell className="font-semibold">{formatAmount(payment.amount, payment.currency)}</TableCell>
+                                    <TableCell>{getStatusBadge(payment.status)}</TableCell>
+                                    <TableCell className="text-right">
+                                        <Button variant="outline" size="sm" onClick={() => handleDownloadInvoice(payment)} disabled={downloadingId === payment.id}>
+                                            {downloadingId === payment.id ? (
+                                                <>
+                                                    <Loader2 className="h-4 w-4 mr-2 animate-spin" />
+                                                    Downloading...
+                                                </>
+                                            ) : (
+                                                <>
+                                                    <Download className="h-4 w-4 mr-2" />
+                                                    Invoice
+                                                </>
+                                            )}
+                                        </Button>
+                                    </TableCell>
+                                </TableRow>
+                            ))}
+                        </TableBody>
+                    </Table>
+                </div>
+            </CardContent>
+        </Card>
+    );
 }

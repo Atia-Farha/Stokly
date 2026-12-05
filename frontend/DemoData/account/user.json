@@ -1,12 +1,12 @@
 {
-  "id": "usr_owner",
-  "email": "owner@shaplamart.demo",
-  "firstName": "Nadia",
-  "lastName": "Rahman",
-  "role": "owner",
-  "status": "active",
-  "isEmailVerified": true,
-  "locale": "en",
-  "organizationId": "org_shapla",
-  "createdAt": "2025-10-10T05:00:00.000Z"
+    "id": "usr_owner",
+    "email": "owner@shaplamart.demo",
+    "firstName": "Nadia",
+    "lastName": "Rahman",
+    "role": "owner",
+    "status": "active",
+    "isEmailVerified": true,
+    "locale": "en",
+    "organizationId": "org_shapla",
+    "createdAt": "2025-10-10T05:00:00.000Z"
 }

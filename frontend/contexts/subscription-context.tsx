@@ -120,11 +120,7 @@ export function SubscriptionProvider({ children }: { children: React.ReactNode }
         subscriptionStatus,
     };
 
-    return (
-        <SubscriptionContext.Provider value={value}>
-            {children}
-        </SubscriptionContext.Provider>
-    );
+    return <SubscriptionContext.Provider value={value}>{children}</SubscriptionContext.Provider>;
 }
 
 export function useSubscription() {

@@ -1,70 +1,51 @@
 {
-  "headlines": {
-    "product": {
-      "english": "Meet {topic} at {shop}",
-      "bangla": "{shop}-এ এখন {topic}"
+    "headlines": {
+        "product": {
+            "english": "Meet {topic} at {shop}",
+            "bangla": "{shop}-এ এখন {topic}"
+        },
+        "promotion": {
+            "english": "{offer} on {topic}",
+            "bangla": "{topic}-এ {offer}"
+        },
+        "awareness": {
+            "english": "Your neighbourhood shop for {topic}",
+            "bangla": "{topic}-এর জন্য আপনার পাড়ার দোকান"
+        },
+        "educational": {
+            "english": "3 quick tips: {topic}",
+            "bangla": "৩টি সহজ টিপস: {topic}"
+        },
+        "seasonal": {
+            "english": "Get ready for the season with {topic}",
+            "bangla": "{topic} নিয়ে উৎসবের প্রস্তুতি নিন"
+        }
     },
-    "promotion": {
-      "english": "{offer} on {topic}",
-      "bangla": "{topic}-এ {offer}"
+    "bodies": {
+        "english": {
+            "friendly": "Hey neighbours! {topic} is in stock at {shop}{offerLine}. Order on our website or call {phone} — we deliver across Dhaka the same day.",
+            "professional": "{shop} now offers {topic}{offerLine}. Same-day delivery inside Dhaka with cash on delivery. Call {phone} to order.",
+            "premium": "Carefully selected {topic}, now at {shop}{offerLine}. Delivered fresh to your door the same day.",
+            "urgent": "Hurry — {topic}{offerLine} while stock lasts! Order now at {shop} or call {phone}.",
+            "playful": "Your kitchen called. It wants {topic}{offerLine}. {shop} delivers today — call {phone}."
+        },
+        "bangla": {
+            "friendly": "প্রিয় প্রতিবেশী! {shop}-এ এখন {topic} পাওয়া যাচ্ছে{offerLine}। ওয়েবসাইটে অর্ডার করুন বা {phone} নম্বরে ফোন করুন — ঢাকায় একই দিনে ডেলিভারি।",
+            "professional": "{shop} এখন নিয়ে এসেছে {topic}{offerLine}। ঢাকার ভেতরে একই দিনে ডেলিভারি, ক্যাশ অন ডেলিভারি। অর্ডার করতে কল করুন {phone}।",
+            "premium": "বাছাই করা {topic}, এখন {shop}-এ{offerLine}। একই দিনে তাজা অবস্থায় আপনার দরজায়।",
+            "urgent": "তাড়াতাড়ি করুন — {topic}{offerLine}, স্টক সীমিত! এখনই অর্ডার করুন {shop}-এ অথবা কল করুন {phone}।",
+            "playful": "আপনার রান্নাঘর বলছে {topic} লাগবে{offerLine}! {shop} আজই ডেলিভারি দেয় — কল করুন {phone}।"
+        }
     },
-    "awareness": {
-      "english": "Your neighbourhood shop for {topic}",
-      "bangla": "{topic}-এর জন্য আপনার পাড়ার দোকান"
+    "callToAction": {
+        "english": "Order now — call {phone}",
+        "bangla": "এখনই অর্ডার করুন — কল করুন {phone}"
     },
-    "educational": {
-      "english": "3 quick tips: {topic}",
-      "bangla": "৩টি সহজ টিপস: {topic}"
-    },
-    "seasonal": {
-      "english": "Get ready for the season with {topic}",
-      "bangla": "{topic} নিয়ে উৎসবের প্রস্তুতি নিন"
+    "hashtags": {
+        "base": ["ShaplaMart", "Dhanmondi", "DhakaShopping", "HomeDelivery"],
+        "facebook": ["ShopLocal", "CashOnDelivery"],
+        "instagram": ["DhakaFoodie", "InstaShop", "FreshEveryday"],
+        "linkedin": ["SmallBusiness", "Bangladesh", "Retail"],
+        "x": ["Dhaka", "Deals"]
     }
-  },
-  "bodies": {
-    "english": {
-      "friendly": "Hey neighbours! {topic} is in stock at {shop}{offerLine}. Order on our website or call {phone} — we deliver across Dhaka the same day.",
-      "professional": "{shop} now offers {topic}{offerLine}. Same-day delivery inside Dhaka with cash on delivery. Call {phone} to order.",
-      "premium": "Carefully selected {topic}, now at {shop}{offerLine}. Delivered fresh to your door the same day.",
-      "urgent": "Hurry — {topic}{offerLine} while stock lasts! Order now at {shop} or call {phone}.",
-      "playful": "Your kitchen called. It wants {topic}{offerLine}. {shop} delivers today — call {phone}."
-    },
-    "bangla": {
-      "friendly": "প্রিয় প্রতিবেশী! {shop}-এ এখন {topic} পাওয়া যাচ্ছে{offerLine}। ওয়েবসাইটে অর্ডার করুন বা {phone} নম্বরে ফোন করুন — ঢাকায় একই দিনে ডেলিভারি।",
-      "professional": "{shop} এখন নিয়ে এসেছে {topic}{offerLine}। ঢাকার ভেতরে একই দিনে ডেলিভারি, ক্যাশ অন ডেলিভারি। অর্ডার করতে কল করুন {phone}।",
-      "premium": "বাছাই করা {topic}, এখন {shop}-এ{offerLine}। একই দিনে তাজা অবস্থায় আপনার দরজায়।",
-      "urgent": "তাড়াতাড়ি করুন — {topic}{offerLine}, স্টক সীমিত! এখনই অর্ডার করুন {shop}-এ অথবা কল করুন {phone}।",
-      "playful": "আপনার রান্নাঘর বলছে {topic} লাগবে{offerLine}! {shop} আজই ডেলিভারি দেয় — কল করুন {phone}।"
-    }
-  },
-  "callToAction": {
-    "english": "Order now — call {phone}",
-    "bangla": "এখনই অর্ডার করুন — কল করুন {phone}"
-  },
-  "hashtags": {
-    "base": [
-      "ShaplaMart",
-      "Dhanmondi",
-      "DhakaShopping",
-      "HomeDelivery"
-    ],
-    "facebook": [
-      "ShopLocal",
-      "CashOnDelivery"
-    ],
-    "instagram": [
-      "DhakaFoodie",
-      "InstaShop",
-      "FreshEveryday"
-    ],
-    "linkedin": [
-      "SmallBusiness",
-      "Bangladesh",
-      "Retail"
-    ],
-    "x": [
-      "Dhaka",
-      "Deals"
-    ]
-  }
 }

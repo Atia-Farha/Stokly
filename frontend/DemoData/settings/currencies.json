@@ -1,127 +1,118 @@
 {
-  "all": [
-    {
-      "code": "BDT",
-      "currency": "Bangladeshi Taka",
-      "country": "Bangladesh",
-      "symbol": "৳"
-    },
-    {
-      "code": "USD",
-      "currency": "US Dollar",
-      "country": "United States",
-      "symbol": "$"
-    },
-    {
-      "code": "EUR",
-      "currency": "Euro",
-      "country": "European Union",
-      "symbol": "€"
-    },
-    {
-      "code": "GBP",
-      "currency": "British Pound",
-      "country": "United Kingdom",
-      "symbol": "£"
-    },
-    {
-      "code": "INR",
-      "currency": "Indian Rupee",
-      "country": "India",
-      "symbol": "₹"
-    },
-    {
-      "code": "PKR",
-      "currency": "Pakistani Rupee",
-      "country": "Pakistan",
-      "symbol": "₨"
-    },
-    {
-      "code": "LKR",
-      "currency": "Sri Lankan Rupee",
-      "country": "Sri Lanka",
-      "symbol": "₨"
-    },
-    {
-      "code": "NPR",
-      "currency": "Nepalese Rupee",
-      "country": "Nepal",
-      "symbol": "₨"
-    },
-    {
-      "code": "AED",
-      "currency": "UAE Dirham",
-      "country": "United Arab Emirates",
-      "symbol": "د.إ"
-    },
-    {
-      "code": "SAR",
-      "currency": "Saudi Riyal",
-      "country": "Saudi Arabia",
-      "symbol": "﷼"
-    },
-    {
-      "code": "MYR",
-      "currency": "Malaysian Ringgit",
-      "country": "Malaysia",
-      "symbol": "RM"
-    },
-    {
-      "code": "SGD",
-      "currency": "Singapore Dollar",
-      "country": "Singapore",
-      "symbol": "S$"
-    },
-    {
-      "code": "JPY",
-      "currency": "Japanese Yen",
-      "country": "Japan",
-      "symbol": "¥"
-    },
-    {
-      "code": "CNY",
-      "currency": "Chinese Yuan",
-      "country": "China",
-      "symbol": "¥"
-    },
-    {
-      "code": "CAD",
-      "currency": "Canadian Dollar",
-      "country": "Canada",
-      "symbol": "C$"
-    },
-    {
-      "code": "AUD",
-      "currency": "Australian Dollar",
-      "country": "Australia",
-      "symbol": "A$"
-    },
-    {
-      "code": "THB",
-      "currency": "Thai Baht",
-      "country": "Thailand",
-      "symbol": "฿"
-    },
-    {
-      "code": "KRW",
-      "currency": "South Korean Won",
-      "country": "South Korea",
-      "symbol": "₩"
+    "all": [
+        {
+            "code": "BDT",
+            "currency": "Bangladeshi Taka",
+            "country": "Bangladesh",
+            "symbol": "৳"
+        },
+        {
+            "code": "USD",
+            "currency": "US Dollar",
+            "country": "United States",
+            "symbol": "$"
+        },
+        {
+            "code": "EUR",
+            "currency": "Euro",
+            "country": "European Union",
+            "symbol": "€"
+        },
+        {
+            "code": "GBP",
+            "currency": "British Pound",
+            "country": "United Kingdom",
+            "symbol": "£"
+        },
+        {
+            "code": "INR",
+            "currency": "Indian Rupee",
+            "country": "India",
+            "symbol": "₹"
+        },
+        {
+            "code": "PKR",
+            "currency": "Pakistani Rupee",
+            "country": "Pakistan",
+            "symbol": "₨"
+        },
+        {
+            "code": "LKR",
+            "currency": "Sri Lankan Rupee",
+            "country": "Sri Lanka",
+            "symbol": "₨"
+        },
+        {
+            "code": "NPR",
+            "currency": "Nepalese Rupee",
+            "country": "Nepal",
+            "symbol": "₨"
+        },
+        {
+            "code": "AED",
+            "currency": "UAE Dirham",
+            "country": "United Arab Emirates",
+            "symbol": "د.إ"
+        },
+        {
+            "code": "SAR",
+            "currency": "Saudi Riyal",
+            "country": "Saudi Arabia",
+            "symbol": "﷼"
+        },
+        {
+            "code": "MYR",
+            "currency": "Malaysian Ringgit",
+            "country": "Malaysia",
+            "symbol": "RM"
+        },
+        {
+            "code": "SGD",
+            "currency": "Singapore Dollar",
+            "country": "Singapore",
+            "symbol": "S$"
+        },
+        {
+            "code": "JPY",
+            "currency": "Japanese Yen",
+            "country": "Japan",
+            "symbol": "¥"
+        },
+        {
+            "code": "CNY",
+            "currency": "Chinese Yuan",
+            "country": "China",
+            "symbol": "¥"
+        },
+        {
+            "code": "CAD",
+            "currency": "Canadian Dollar",
+            "country": "Canada",
+            "symbol": "C$"
+        },
+        {
+            "code": "AUD",
+            "currency": "Australian Dollar",
+            "country": "Australia",
+            "symbol": "A$"
+        },
+        {
+            "code": "THB",
+            "currency": "Thai Baht",
+            "country": "Thailand",
+            "symbol": "฿"
+        },
+        {
+            "code": "KRW",
+            "currency": "South Korean Won",
+            "country": "South Korea",
+            "symbol": "₩"
+        }
+    ],
+    "popular": ["BDT", "USD", "EUR", "GBP", "INR", "AED", "SAR", "MYR"],
+    "user": {
+        "currencyCode": "BDT",
+        "currencySymbol": "৳",
+        "currencyName": "Bangladeshi Taka"
     }
-  ],
-  "popular": [
-    "BDT",
-    "USD",
-    "EUR",
-    "GBP",
-    "INR",
-    "AED",
-    "SAR",
-    "MYR"
-  ],
-  "user": {
-    "currencyCode": "BDT",
-    "currencySymbol": "৳",
-    "currencyName": "Bangladeshi Taka"
-  }
 }

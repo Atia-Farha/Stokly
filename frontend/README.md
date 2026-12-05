@@ -44,14 +44,14 @@ DemoData/
 
 ## Code layout
 
-| Path | What it is |
-| --- | --- |
-| `app/` | Next.js App Router pages (business app, auth, public storefront under `store/[slug]`) |
-| `features/`, `components/` | Screens and UI components (shadcn/ui on Radix) |
-| `lib/*-service.ts` | The data services the UI calls. Each keeps an API-style contract: same methods, parameters and response types a backend would provide |
-| `lib/data/` | Local data source behind the services: `store.ts` (loads `DemoData`, date alignment, persistence), `query.ts` (filtering, paging, errors), `session.ts` |
-| `messages/` | English and Bangla UI strings (next-intl) |
-| `public/demo/` | Product and storefront artwork |
+| Path                       | What it is                                                                                                                                              |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `app/`                     | Next.js App Router pages (business app, auth, public storefront under `store/[slug]`)                                                                   |
+| `features/`, `components/` | Screens and UI components (shadcn/ui on Radix)                                                                                                          |
+| `lib/*-service.ts`         | The data services the UI calls. Each keeps an API-style contract: same methods, parameters and response types a backend would provide                   |
+| `lib/data/`                | Local data source behind the services: `store.ts` (loads `DemoData`, date alignment, persistence), `query.ts` (filtering, paging, errors), `session.ts` |
+| `messages/`                | English and Bangla UI strings (next-intl)                                                                                                               |
+| `public/demo/`             | Product and storefront artwork                                                                                                                          |
 
 ## Adding a backend later
 

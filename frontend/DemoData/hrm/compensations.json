@@ -1,116 +1,116 @@
 [
-  {
-    "id": "cmp_1a",
-    "employeeId": "emp_1",
-    "payType": "monthly",
-    "baseRate": 16560,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2025-04-03",
-    "effectiveTo": "2026-08-06",
-    "notes": "Joining salary"
-  },
-  {
-    "id": "cmp_1b",
-    "employeeId": "emp_1",
-    "payType": "monthly",
-    "baseRate": 18000,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2026-08-07",
-    "notes": "Annual increment"
-  },
-  {
-    "id": "cmp_2a",
-    "employeeId": "emp_2",
-    "payType": "monthly",
-    "baseRate": 14720,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2025-06-12",
-    "effectiveTo": "2026-08-06",
-    "notes": "Joining salary"
-  },
-  {
-    "id": "cmp_2b",
-    "employeeId": "emp_2",
-    "payType": "monthly",
-    "baseRate": 16000,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2026-08-07",
-    "notes": "Annual increment"
-  },
-  {
-    "id": "cmp_3a",
-    "employeeId": "emp_3",
-    "payType": "daily",
-    "baseRate": 598,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2026-02-07",
-    "effectiveTo": "2026-08-06",
-    "notes": "Joining salary"
-  },
-  {
-    "id": "cmp_3b",
-    "employeeId": "emp_3",
-    "payType": "daily",
-    "baseRate": 650,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2026-08-07",
-    "notes": "Annual increment"
-  },
-  {
-    "id": "cmp_4a",
-    "employeeId": "emp_4",
-    "payType": "monthly",
-    "baseRate": 13800,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2026-05-08",
-    "effectiveTo": "2026-08-06",
-    "notes": "Joining salary"
-  },
-  {
-    "id": "cmp_4b",
-    "employeeId": "emp_4",
-    "payType": "monthly",
-    "baseRate": 15000,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2026-08-07",
-    "notes": "Annual increment"
-  },
-  {
-    "id": "cmp_5a",
-    "employeeId": "emp_5",
-    "payType": "monthly",
-    "baseRate": 29440,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2025-01-03",
-    "effectiveTo": "2026-08-06",
-    "notes": "Joining salary"
-  },
-  {
-    "id": "cmp_5b",
-    "employeeId": "emp_5",
-    "payType": "monthly",
-    "baseRate": 32000,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2026-08-07",
-    "notes": "Annual increment"
-  },
-  {
-    "id": "cmp_6a",
-    "employeeId": "emp_6",
-    "payType": "monthly",
-    "baseRate": 13800,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2025-08-11",
-    "effectiveTo": "2026-08-06",
-    "notes": "Joining salary"
-  },
-  {
-    "id": "cmp_6b",
-    "employeeId": "emp_6",
-    "payType": "monthly",
-    "baseRate": 15000,
-    "currencyCode": "BDT",
-    "effectiveFrom": "2026-08-07",
-    "notes": "Annual increment"
-  }
+    {
+        "id": "cmp_1a",
+        "employeeId": "emp_1",
+        "payType": "monthly",
+        "baseRate": 16560,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2025-04-03",
+        "effectiveTo": "2026-08-06",
+        "notes": "Joining salary"
+    },
+    {
+        "id": "cmp_1b",
+        "employeeId": "emp_1",
+        "payType": "monthly",
+        "baseRate": 18000,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2026-08-07",
+        "notes": "Annual increment"
+    },
+    {
+        "id": "cmp_2a",
+        "employeeId": "emp_2",
+        "payType": "monthly",
+        "baseRate": 14720,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2025-06-12",
+        "effectiveTo": "2026-08-06",
+        "notes": "Joining salary"
+    },
+    {
+        "id": "cmp_2b",
+        "employeeId": "emp_2",
+        "payType": "monthly",
+        "baseRate": 16000,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2026-08-07",
+        "notes": "Annual increment"
+    },
+    {
+        "id": "cmp_3a",
+        "employeeId": "emp_3",
+        "payType": "daily",
+        "baseRate": 598,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2026-02-07",
+        "effectiveTo": "2026-08-06",
+        "notes": "Joining salary"
+    },
+    {
+        "id": "cmp_3b",
+        "employeeId": "emp_3",
+        "payType": "daily",
+        "baseRate": 650,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2026-08-07",
+        "notes": "Annual increment"
+    },
+    {
+        "id": "cmp_4a",
+        "employeeId": "emp_4",
+        "payType": "monthly",
+        "baseRate": 13800,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2026-05-08",
+        "effectiveTo": "2026-08-06",
+        "notes": "Joining salary"
+    },
+    {
+        "id": "cmp_4b",
+        "employeeId": "emp_4",
+        "payType": "monthly",
+        "baseRate": 15000,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2026-08-07",
+        "notes": "Annual increment"
+    },
+    {
+        "id": "cmp_5a",
+        "employeeId": "emp_5",
+        "payType": "monthly",
+        "baseRate": 29440,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2025-01-03",
+        "effectiveTo": "2026-08-06",
+        "notes": "Joining salary"
+    },
+    {
+        "id": "cmp_5b",
+        "employeeId": "emp_5",
+        "payType": "monthly",
+        "baseRate": 32000,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2026-08-07",
+        "notes": "Annual increment"
+    },
+    {
+        "id": "cmp_6a",
+        "employeeId": "emp_6",
+        "payType": "monthly",
+        "baseRate": 13800,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2025-08-11",
+        "effectiveTo": "2026-08-06",
+        "notes": "Joining salary"
+    },
+    {
+        "id": "cmp_6b",
+        "employeeId": "emp_6",
+        "payType": "monthly",
+        "baseRate": 15000,
+        "currencyCode": "BDT",
+        "effectiveFrom": "2026-08-07",
+        "notes": "Annual increment"
+    }
 ]

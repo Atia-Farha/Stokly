@@ -10,48 +10,42 @@ import { hasSession } from '@/lib/data/session';
 import { PageSkeleton } from '@/components/ui/page-primitives';
 
 function ProtectedContent({ children }: { children: React.ReactNode }) {
-  const { isAuthenticated, isLoading } = useAuth();
-  const router = useRouter();
+    const { isAuthenticated, isLoading } = useAuth();
+    const router = useRouter();
 
-  useEffect(() => {
-    // Also check the stored session as a fallback during navigation
-    const hasToken = hasSession();
-    if (!isLoading && !isAuthenticated && !hasToken) {
-      router.push('/auth/login');
+    useEffect(() => {
+        // Also check the stored session as a fallback during navigation
+        const hasToken = hasSession();
+        if (!isLoading && !isAuthenticated && !hasToken) {
+            router.push('/auth/login');
+        }
+    }, [isAuthenticated, isLoading, router]);
+
+    // Show loading state while checking authentication
+    if (isLoading) {
+        return (
+            <div className="min-h-screen bg-background p-6 sm:p-10">
+                <PageSkeleton />
+            </div>
+        );
     }
-  }, [isAuthenticated, isLoading, router]);
 
-  // Show loading state while checking authentication
-  if (isLoading) {
-    return <div className="min-h-screen bg-background p-6 sm:p-10"><PageSkeleton /></div>;
-  }
+    // Don't render children if not authenticated (redirect in progress)
+    // Also check the stored session to prevent flicker during navigation
+    const hasToken = hasSession();
+    if (!isAuthenticated && !hasToken) {
+        return null;
+    }
 
-  // Don't render children if not authenticated (redirect in progress)
-  // Also check the stored session to prevent flicker during navigation
-  const hasToken = hasSession();
-  if (!isAuthenticated && !hasToken) {
-    return null;
-  }
-
-  return (
-    <SubscriptionProvider>
-      <SubscriptionGuard>
-        <LayoutContent>
-          {children}
-        </LayoutContent>
-      </SubscriptionGuard>
-    </SubscriptionProvider>
-  );
+    return (
+        <SubscriptionProvider>
+            <SubscriptionGuard>
+                <LayoutContent>{children}</LayoutContent>
+            </SubscriptionGuard>
+        </SubscriptionProvider>
+    );
 }
 
-export default function ProtectedLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <ProtectedContent>
-      {children}
-    </ProtectedContent>
-  );
+export default function ProtectedLayout({ children }: { children: React.ReactNode }) {
+    return <ProtectedContent>{children}</ProtectedContent>;
 }

@@ -16,141 +16,96 @@ import { TryDemoButton } from '@/components/demo/try-demo-button';
 import { demoLogin } from '@/lib/data/store';
 
 const loginSchema = z.object({
-  email: z.string().email('Please enter a valid email address'),
-  password: z.string().min(1, 'Password is required'),
+    email: z.string().email('Please enter a valid email address'),
+    password: z.string().min(1, 'Password is required'),
 });
 
 type LoginForm = z.infer<typeof loginSchema>;
 
 export default function LoginPage() {
-  const [showPassword, setShowPassword] = useState(false);
-  const { login } = useAuth();
+    const [showPassword, setShowPassword] = useState(false);
+    const { login } = useAuth();
 
-  const {
-    register,
-    handleSubmit,
-    formState: { errors, isSubmitting },
-  } = useForm<LoginForm>({
-    resolver: zodResolver(loginSchema),
-    defaultValues: demoLogin,
-  });
+    const {
+        register,
+        handleSubmit,
+        formState: { errors, isSubmitting },
+    } = useForm<LoginForm>({
+        resolver: zodResolver(loginSchema),
+        defaultValues: demoLogin,
+    });
 
-  const onSubmit = async (data: LoginForm) => {
-    try {
-      await login(data);
-    } catch (error) {
-      // Error handling is done in the login function
-    }
-  };
+    const onSubmit = async (data: LoginForm) => {
+        try {
+            await login(data);
+        } catch (error) {
+            // Error handling is done in the login function
+        }
+    };
 
-  return (
-    <div className="min-h-[calc(100vh-3.5rem)] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-md w-full space-y-8">
-        <div className="text-center">
-          <h2 className="mt-6 text-3xl font-extrabold text-foreground">
-            Sign in to your account
-          </h2>
-          <p className="mt-2 text-sm text-muted-foreground">
-            Or{' '}
-            <Link href="/auth/register" className="font-medium text-primary hover:text-primary/90">
-              create a new account
-            </Link>
-          </p>
-        </div>
+    return (
+        <div className="min-h-[calc(100vh-3.5rem)] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+            <div className="max-w-md w-full space-y-8">
+                <Card>
+                    <CardHeader>
+                        <CardTitle>Welcome back</CardTitle>
+                        <CardDescription>This is a demo workspace. The sample owner account is filled in — any email and password will sign you in.</CardDescription>
+                    </CardHeader>
+                    <CardContent>
+                        <form onSubmit={handleSubmit(onSubmit)} className="space-y-6" noValidate>
+                            <div>
+                                <Label htmlFor="email">Email address</Label>
+                                <Input id="email" type="email" autoComplete="email" {...register('email')} className="mt-1" placeholder="Enter your email" />
+                                {errors.email && <p className="mt-1 text-sm text-red-600">{errors.email.message}</p>}
+                            </div>
 
-        <Card>
-          <CardHeader>
-            <CardTitle>Welcome back</CardTitle>
-            <CardDescription>
-              This is a demo workspace. The sample owner account is filled in — any email and password will sign you in.
-            </CardDescription>
-          </CardHeader>
-          <CardContent>
-            <form onSubmit={handleSubmit(onSubmit)} className="space-y-6" noValidate>
-              <div>
-                <Label htmlFor="email">Email address</Label>
-                <Input
-                  id="email"
-                  type="email"
-                  autoComplete="email"
-                  {...register('email')}
-                  className="mt-1"
-                  placeholder="Enter your email"
-                />
-                {errors.email && (
-                  <p className="mt-1 text-sm text-red-600">{errors.email.message}</p>
-                )}
-              </div>
+                            <div>
+                                <Label htmlFor="password">Password</Label>
+                                <div className="mt-1 relative">
+                                    <Input id="password" type={showPassword ? 'text' : 'password'} autoComplete="current-password" {...register('password')} placeholder="Enter your password" />
+                                    <button type="button" className="absolute inset-y-0 right-0 pr-3 flex items-center" onClick={() => setShowPassword(!showPassword)} aria-label={showPassword ? 'Hide password' : 'Show password'}>
+                                        {showPassword ? <EyeOff className="h-4 w-4 text-muted-foreground" /> : <Eye className="h-4 w-4 text-muted-foreground" />}
+                                    </button>
+                                </div>
+                                {errors.password && <p className="mt-1 text-sm text-red-600">{errors.password.message}</p>}
+                            </div>
 
-              <div>
-                <Label htmlFor="password">Password</Label>
-                <div className="mt-1 relative">
-                  <Input
-                    id="password"
-                    type={showPassword ? 'text' : 'password'}
-                    autoComplete="current-password"
-                    {...register('password')}
-                    placeholder="Enter your password"
-                  />
-                  <button
-                    type="button"
-                    className="absolute inset-y-0 right-0 pr-3 flex items-center"
-                    onClick={() => setShowPassword(!showPassword)}
-                    aria-label={showPassword ? 'Hide password' : 'Show password'}
-                  >
-                    {showPassword ? (
-                      <EyeOff className="h-4 w-4 text-muted-foreground" />
-                    ) : (
-                      <Eye className="h-4 w-4 text-muted-foreground" />
-                    )}
-                  </button>
+                            <div className="flex items-center justify-between">
+                                <Link href="/auth/forgot-password" className="text-sm text-primary hover:text-primary/90">
+                                    Forgot your password?
+                                </Link>
+                            </div>
+
+                            <Button type="submit" className="w-full" disabled={isSubmitting}>
+                                {isSubmitting ? (
+                                    <>
+                                        <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                                        Signing in...
+                                    </>
+                                ) : (
+                                    'Sign in'
+                                )}
+                            </Button>
+                        </form>
+                        <div className="relative my-6 text-center text-xs uppercase text-muted-foreground">
+                            <span className="relative z-10 bg-card px-2">or</span>
+                            <span className="absolute inset-x-0 top-1/2 h-px bg-border" aria-hidden="true" />
+                        </div>
+                        <TryDemoButton type="button" variant="outline" className="w-full">
+                            Open the demo shop
+                        </TryDemoButton>
+                    </CardContent>
+                </Card>
+
+                <div className="mt-6 text-center">
+                    <p className="text-sm text-muted-foreground">
+                        Don't have an account?{' '}
+                        <Link href="/auth/register" className="text-primary hover:text-primary/90">
+                            Sign up
+                        </Link>
+                    </p>
                 </div>
-                {errors.password && (
-                  <p className="mt-1 text-sm text-red-600">{errors.password.message}</p>
-                )}
-              </div>
-
-              <div className="flex items-center justify-between">
-                <Link
-                  href="/auth/forgot-password"
-                  className="text-sm text-primary hover:text-primary/90"
-                >
-                  Forgot your password?
-                </Link>
-              </div>
-
-              <Button
-                type="submit"
-                className="w-full"
-                disabled={isSubmitting}
-              >
-                {isSubmitting ? (
-                  <>
-                    <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                    Signing in...
-                  </>
-                ) : (
-                  'Sign in'
-                )}
-              </Button>
-            </form>
-            <div className="relative my-6 text-center text-xs uppercase text-muted-foreground">
-              <span className="relative z-10 bg-card px-2">or</span>
-              <span className="absolute inset-x-0 top-1/2 h-px bg-border" aria-hidden="true" />
             </div>
-            <TryDemoButton type="button" variant="outline" className="w-full">Open the demo shop</TryDemoButton>
-          </CardContent>
-        </Card>
-
-        <div className="mt-6 text-center">
-          <p className="text-sm text-muted-foreground">
-            Don't have an account?{' '}
-            <Link href="/auth/register" className="text-primary hover:text-primary/90">
-              Sign up
-            </Link>
-          </p>
         </div>
-      </div>
-    </div>
-  );
+    );
 }

@@ -1,26 +1,26 @@
 [
-  {
-    "id": "dep_1",
-    "name": "Sales Floor",
-    "description": "Counter, billing and customer help",
-    "isActive": true
-  },
-  {
-    "id": "dep_2",
-    "name": "Warehouse",
-    "description": "Receiving, stock and storage",
-    "isActive": true
-  },
-  {
-    "id": "dep_3",
-    "name": "Delivery",
-    "description": "Home delivery and courier handover",
-    "isActive": true
-  },
-  {
-    "id": "dep_4",
-    "name": "Management",
-    "description": "Store operations and accounts",
-    "isActive": true
-  }
+    {
+        "id": "dep_1",
+        "name": "Sales Floor",
+        "description": "Counter, billing and customer help",
+        "isActive": true
+    },
+    {
+        "id": "dep_2",
+        "name": "Warehouse",
+        "description": "Receiving, stock and storage",
+        "isActive": true
+    },
+    {
+        "id": "dep_3",
+        "name": "Delivery",
+        "description": "Home delivery and courier handover",
+        "isActive": true
+    },
+    {
+        "id": "dep_4",
+        "name": "Management",
+        "description": "Store operations and accounts",
+        "isActive": true
+    }
 ]

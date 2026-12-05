@@ -1,0 +1,27 @@
+# Dependencies & build artifacts
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Lockfiles & generated data
+package-lock.json
+*.min.js
+*.min.css
+*.svg
+backend/load_test_results_*/
+
+# Python (formatted by Ruff)
+*.py
+
+# Environment & secrets
+.env
+.env.*
+!.env.example

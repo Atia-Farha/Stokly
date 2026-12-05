@@ -1,3 +1,3 @@
-import { MyAttendancePage } from '@/features/hrm/my-attendance-page'
+import { MyAttendancePage } from '@/features/hrm/my-attendance-page';
 
-export default MyAttendancePage
+export default MyAttendancePage;
